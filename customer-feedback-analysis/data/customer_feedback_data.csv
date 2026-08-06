@@ -1,0 +1,1501 @@
+FeedbackID,FeedbackDate,CustomerID,Channel,Region,IssueCategory,Rating,Sentiment,CommentText,Resolved
+501170,2023-06-01,CUST1299,App Review,West,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500021,2023-06-02,CUST1255,App Review,West,Product Quality,2,Negative,Poor customer service response.,No
+500507,2023-06-03,CUST1005,Email,East,Pricing,5,Positive,Excellent customer service experience.,Yes
+501456,2023-06-03,CUST1220,App Review,West,Return/Refund,1,Negative,App keeps crashing during checkout.,Yes
+500963,2023-06-03,CUST1410,App Review,West,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501200,2023-06-03,CUST1477,Call Center,West,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500337,2023-06-04,CUST1144,Call Center,North,Return/Refund,2,Negative,Product quality was below expectations.,No
+500897,2023-06-04,CUST1026,Call Center,East,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500332,2023-06-04,CUST1283,App Review,Central,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500578,2023-06-04,CUST1345,Social Media,South,Pricing,5,Positive,Smooth app experience overall.,Yes
+500254,2023-06-04,CUST1081,Website Survey,Central,Return/Refund,3,Neutral,Average experience overall.,Yes
+501110,2023-06-04,CUST1073,Email,Central,Customer Service,1,Negative,Delivery was delayed by a week.,No
+501322,2023-06-05,CUST1007,Call Center,North,Customer Service,3,Neutral,Average experience overall.,Yes
+500904,2023-06-05,CUST1019,Website Survey,West,Product Quality,3,Neutral,Product met basic expectations.,Yes
+501103,2023-06-05,CUST1016,Call Center,West,Pricing,3,Neutral,Average experience overall.,Yes
+501408,2023-06-07,CUST1422,Social Media,West,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500630,2023-06-07,CUST1379,App Review,South,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500093,2023-06-07,CUST1200,Website Survey,Central,Pricing,3,Neutral,Average experience overall.,Yes
+500087,2023-06-08,CUST1315,Social Media,North,App/Website Issue,2,Negative,App keeps crashing during checkout.,Yes
+500150,2023-06-09,CUST1303,Call Center,South,Product Quality,4,Positive,Excellent customer service experience.,Yes
+500885,2023-06-09,CUST1247,Social Media,West,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501439,2023-06-09,CUST1361,Social Media,West,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500363,2023-06-09,CUST1440,App Review,Central,Delivery Delay,4,Positive,"Loved the product, will buy again.",Yes
+501084,2023-06-09,CUST1052,Email,North,Customer Service,3,Neutral,Average experience overall.,Yes
+500461,2023-06-10,CUST1156,App Review,West,Delivery Delay,2,Negative,Refund process took too long.,Yes
+500584,2023-06-10,CUST1005,Call Center,East,Pricing,3,Neutral,Average experience overall.,Yes
+500236,2023-06-10,CUST1142,Social Media,South,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500970,2023-06-10,CUST1214,App Review,West,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500251,2023-06-11,CUST1164,App Review,Central,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500501,2023-06-11,CUST1438,Website Survey,South,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500698,2023-06-12,CUST1351,Website Survey,West,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+501214,2023-06-12,CUST1370,Website Survey,South,Product Quality,2,Negative,Delivery was delayed by a week.,Yes
+500801,2023-06-12,CUST1409,Email,East,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500984,2023-06-13,CUST1000,Website Survey,East,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500407,2023-06-13,CUST1355,Website Survey,North,Pricing,1,Negative,Delivery was delayed by a week.,Yes
+500640,2023-06-13,CUST1428,Call Center,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500455,2023-06-13,CUST1499,Website Survey,South,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501444,2023-06-14,CUST1105,Email,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+501035,2023-06-14,CUST1371,Email,Central,App/Website Issue,1,Negative,Overpriced compared to competitors.,Yes
+501109,2023-06-15,CUST1042,Call Center,North,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+501152,2023-06-15,CUST1190,Email,East,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500487,2023-06-15,CUST1350,Email,Central,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500727,2023-06-15,CUST1344,Call Center,South,App/Website Issue,4,Positive,Excellent customer service experience.,Yes
+500149,2023-06-16,CUST1142,App Review,Central,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500418,2023-06-16,CUST1026,App Review,West,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500723,2023-06-17,CUST1351,App Review,North,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500559,2023-06-17,CUST1174,Email,East,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500066,2023-06-17,CUST1213,Website Survey,North,Product Quality,2,Negative,Product quality was below expectations.,Yes
+500077,2023-06-17,CUST1210,Email,Central,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500091,2023-06-17,CUST1480,Call Center,East,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500262,2023-06-18,CUST1153,Website Survey,East,App/Website Issue,1,Negative,Product quality was below expectations.,Yes
+500558,2023-06-18,CUST1344,Email,South,Packaging,2,Negative,Product quality was below expectations.,No
+501416,2023-06-18,CUST1255,App Review,North,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500828,2023-06-18,CUST1344,Email,South,Customer Service,5,Positive,Smooth app experience overall.,Yes
+501088,2023-06-19,CUST1008,Call Center,South,Product Quality,5,Positive,Smooth app experience overall.,Yes
+501474,2023-06-19,CUST1085,Website Survey,Central,Customer Service,1,Negative,Product quality was below expectations.,No
+500658,2023-06-19,CUST1012,App Review,South,Customer Service,5,Positive,Excellent customer service experience.,Yes
+501099,2023-06-19,CUST1047,App Review,South,Product Quality,2,Negative,Poor customer service response.,Yes
+500778,2023-06-20,CUST1014,Social Media,East,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+501376,2023-06-21,CUST1325,Call Center,West,Customer Service,2,Negative,Product quality was below expectations.,Yes
+501171,2023-06-22,CUST1396,App Review,Central,Return/Refund,1,Negative,Delivery was delayed by a week.,Yes
+501173,2023-06-23,CUST1150,Email,South,Product Quality,3,Neutral,Average experience overall.,Yes
+500244,2023-06-23,CUST1169,Website Survey,North,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+501119,2023-06-23,CUST1098,Email,East,Packaging,1,Negative,Product quality was below expectations.,Yes
+500687,2023-06-23,CUST1037,Email,South,Customer Service,2,Negative,Poor customer service response.,Yes
+500258,2023-06-24,CUST1238,App Review,West,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500381,2023-06-24,CUST1204,Email,North,Delivery Delay,4,Positive,Fast delivery and good packaging.,Yes
+500151,2023-06-24,CUST1394,Email,West,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500347,2023-06-24,CUST1146,Call Center,North,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+501406,2023-06-24,CUST1476,Website Survey,East,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501172,2023-06-24,CUST1470,Social Media,North,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500313,2023-06-25,CUST1255,Email,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500382,2023-06-25,CUST1093,App Review,East,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+501384,2023-06-25,CUST1473,App Review,North,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500493,2023-06-25,CUST1171,Website Survey,Central,Pricing,1,Negative,Poor customer service response.,No
+500835,2023-06-25,CUST1320,Email,West,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500585,2023-06-26,CUST1323,Social Media,East,Delivery Delay,2,Negative,Delivery was delayed by a week.,Yes
+500496,2023-06-26,CUST1265,Website Survey,East,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501014,2023-06-27,CUST1237,Social Media,East,Product Quality,1,Negative,Overpriced compared to competitors.,No
+500289,2023-06-27,CUST1197,Website Survey,East,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500386,2023-06-27,CUST1314,Call Center,South,Delivery Delay,1,Negative,Refund process took too long.,Yes
+501104,2023-06-27,CUST1164,Call Center,South,Product Quality,2,Negative,Overpriced compared to competitors.,Yes
+501471,2023-06-27,CUST1454,Call Center,South,Customer Service,3,Neutral,Average experience overall.,Yes
+500339,2023-06-27,CUST1149,Social Media,West,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500368,2023-06-27,CUST1202,App Review,South,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500746,2023-06-27,CUST1289,App Review,North,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500682,2023-06-28,CUST1027,Social Media,North,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500699,2023-06-28,CUST1141,Email,Central,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+501328,2023-06-29,CUST1138,Website Survey,North,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500731,2023-06-29,CUST1330,Call Center,South,Packaging,1,Negative,App keeps crashing during checkout.,Yes
+500610,2023-06-29,CUST1344,Email,Central,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500397,2023-06-29,CUST1414,Website Survey,North,Packaging,2,Negative,Poor customer service response.,No
+500440,2023-06-29,CUST1471,Call Center,Central,Pricing,4,Positive,Smooth app experience overall.,Yes
+500238,2023-06-30,CUST1039,Website Survey,West,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500837,2023-06-30,CUST1364,Website Survey,Central,Packaging,4,Positive,Excellent customer service experience.,Yes
+500064,2023-06-30,CUST1052,App Review,West,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+500924,2023-07-01,CUST1024,Social Media,West,Product Quality,1,Negative,Overpriced compared to competitors.,No
+500761,2023-07-01,CUST1138,Social Media,East,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500465,2023-07-01,CUST1360,Website Survey,Central,App/Website Issue,1,Negative,Poor customer service response.,Yes
+500092,2023-07-02,CUST1138,Email,West,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500049,2023-07-02,CUST1346,Social Media,West,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500705,2023-07-02,CUST1464,App Review,North,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500534,2023-07-03,CUST1216,Website Survey,South,Pricing,5,Positive,Excellent customer service experience.,Yes
+501118,2023-07-03,CUST1258,Social Media,Central,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+501219,2023-07-04,CUST1028,Email,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500499,2023-07-04,CUST1058,Social Media,Central,Delivery Delay,2,Negative,Delivery was delayed by a week.,No
+500591,2023-07-05,CUST1016,Email,Central,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500011,2023-07-06,CUST1495,Email,West,Pricing,3,Neutral,Average experience overall.,Yes
+500019,2023-07-06,CUST1475,Website Survey,Central,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500737,2023-07-07,CUST1361,Social Media,South,Packaging,2,Negative,Poor customer service response.,Yes
+500608,2023-07-07,CUST1006,Website Survey,South,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500717,2023-07-09,CUST1265,Social Media,South,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501463,2023-07-10,CUST1172,Social Media,Central,Return/Refund,1,Negative,Refund process took too long.,Yes
+501021,2023-07-11,CUST1419,Call Center,East,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500378,2023-07-11,CUST1142,Call Center,North,Customer Service,2,Negative,App keeps crashing during checkout.,Yes
+500506,2023-07-11,CUST1041,Website Survey,North,Customer Service,3,Neutral,Average experience overall.,Yes
+500858,2023-07-12,CUST1203,Social Media,Central,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500040,2023-07-12,CUST1165,Call Center,West,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+501151,2023-07-12,CUST1291,Call Center,North,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500491,2023-07-13,CUST1057,Website Survey,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501345,2023-07-13,CUST1466,Call Center,Central,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500919,2023-07-13,CUST1466,App Review,West,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+501487,2023-07-13,CUST1421,Call Center,North,App/Website Issue,1,Negative,Overpriced compared to competitors.,Yes
+501027,2023-07-13,CUST1238,Email,East,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500883,2023-07-14,CUST1169,Email,Central,Pricing,1,Negative,App keeps crashing during checkout.,No
+500648,2023-07-14,CUST1328,App Review,North,Pricing,2,Negative,Delivery was delayed by a week.,No
+501453,2023-07-15,CUST1044,Website Survey,South,Packaging,3,Neutral,Average experience overall.,Yes
+500346,2023-07-15,CUST1459,App Review,West,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500235,2023-07-15,CUST1411,App Review,West,App/Website Issue,1,Negative,Delivery was delayed by a week.,Yes
+500214,2023-07-16,CUST1123,Social Media,South,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500934,2023-07-17,CUST1198,Email,Central,Packaging,2,Negative,Product quality was below expectations.,Yes
+500462,2023-07-19,CUST1050,Email,North,Return/Refund,2,Negative,Refund process took too long.,Yes
+500774,2023-07-19,CUST1324,App Review,West,Customer Service,2,Negative,Poor customer service response.,Yes
+500579,2023-07-21,CUST1152,Social Media,Central,Return/Refund,2,Negative,Refund process took too long.,Yes
+500776,2023-07-21,CUST1142,Call Center,East,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500417,2023-07-21,CUST1425,Social Media,West,Packaging,3,Neutral,"Service was fine, no complaints.",Yes
+500823,2023-07-22,CUST1439,App Review,West,App/Website Issue,4,Positive,Smooth app experience overall.,Yes
+501078,2023-07-22,CUST1239,Social Media,East,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500219,2023-07-23,CUST1109,App Review,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500773,2023-07-23,CUST1473,App Review,Central,Pricing,1,Negative,App keeps crashing during checkout.,Yes
+500845,2023-07-24,CUST1004,Call Center,North,Packaging,5,Positive,Smooth app experience overall.,Yes
+500283,2023-07-24,CUST1025,Email,East,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501059,2023-07-24,CUST1375,App Review,West,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501222,2023-07-24,CUST1250,Call Center,Central,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+501310,2023-07-24,CUST1005,Social Media,West,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+501441,2023-07-25,CUST1081,Call Center,South,Pricing,4,Positive,Fast delivery and good packaging.,Yes
+500209,2023-07-26,CUST1352,Website Survey,South,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500492,2023-07-26,CUST1025,Call Center,Central,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500048,2023-07-27,CUST1292,Social Media,Central,App/Website Issue,4,Positive,"Loved the product, will buy again.",Yes
+500328,2023-07-27,CUST1491,Email,North,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+501449,2023-07-27,CUST1227,Website Survey,South,Return/Refund,2,Negative,Overpriced compared to competitors.,Yes
+500938,2023-07-28,CUST1149,Call Center,East,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+500338,2023-07-28,CUST1200,Website Survey,West,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501426,2023-07-29,CUST1481,App Review,North,Packaging,1,Negative,Product quality was below expectations.,No
+501125,2023-07-29,CUST1221,Call Center,Central,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500882,2023-07-30,CUST1241,Website Survey,South,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501193,2023-07-30,CUST1174,Social Media,Central,Product Quality,3,Neutral,Average experience overall.,Yes
+500231,2023-07-30,CUST1369,App Review,East,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500910,2023-07-31,CUST1229,Email,East,Packaging,3,Neutral,Product met basic expectations.,Yes
+500234,2023-08-01,CUST1483,Website Survey,West,Product Quality,1,Negative,Refund process took too long.,Yes
+501096,2023-08-01,CUST1228,Website Survey,South,Customer Service,2,Negative,Product quality was below expectations.,Yes
+500526,2023-08-01,CUST1198,Email,Central,App/Website Issue,2,Negative,Poor customer service response.,No
+501094,2023-08-02,CUST1072,Website Survey,East,Product Quality,3,Neutral,Average experience overall.,Yes
+500063,2023-08-02,CUST1371,Website Survey,Central,Customer Service,2,Negative,App keeps crashing during checkout.,No
+500111,2023-08-02,CUST1106,Social Media,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500180,2023-08-02,CUST1193,App Review,East,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501368,2023-08-03,CUST1400,Call Center,East,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500215,2023-08-04,CUST1392,Call Center,West,Customer Service,2,Negative,Product quality was below expectations.,Yes
+501473,2023-08-04,CUST1187,Email,South,Packaging,1,Negative,Overpriced compared to competitors.,Yes
+500192,2023-08-04,CUST1334,App Review,Central,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500314,2023-08-05,CUST1114,Call Center,West,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500840,2023-08-05,CUST1161,App Review,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501496,2023-08-06,CUST1213,Email,Central,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501160,2023-08-06,CUST1395,App Review,Central,Return/Refund,2,Negative,App keeps crashing during checkout.,No
+500074,2023-08-06,CUST1166,App Review,West,Customer Service,1,Negative,Poor customer service response.,Yes
+501335,2023-08-06,CUST1137,Social Media,East,Packaging,2,Negative,Poor customer service response.,Yes
+500319,2023-08-06,CUST1292,Call Center,East,Product Quality,2,Negative,Overpriced compared to competitors.,Yes
+500555,2023-08-06,CUST1397,Social Media,Central,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500960,2023-08-07,CUST1147,Email,East,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500476,2023-08-07,CUST1348,Website Survey,Central,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+500789,2023-08-08,CUST1066,Email,West,Delivery Delay,2,Negative,Refund process took too long.,No
+501066,2023-08-08,CUST1104,Call Center,West,App/Website Issue,2,Negative,Delivery was delayed by a week.,No
+501418,2023-08-08,CUST1433,Social Media,West,Pricing,1,Negative,App keeps crashing during checkout.,No
+500026,2023-08-09,CUST1178,Social Media,East,Pricing,5,Positive,Excellent customer service experience.,Yes
+500925,2023-08-10,CUST1299,App Review,East,Customer Service,1,Negative,Refund process took too long.,Yes
+500772,2023-08-10,CUST1225,Social Media,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501253,2023-08-11,CUST1074,Website Survey,East,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+500380,2023-08-11,CUST1430,Call Center,North,Product Quality,2,Negative,Refund process took too long.,Yes
+501011,2023-08-11,CUST1435,Email,South,Pricing,2,Negative,Product quality was below expectations.,No
+500920,2023-08-11,CUST1321,Email,West,Pricing,5,Positive,Excellent customer service experience.,Yes
+500646,2023-08-12,CUST1320,App Review,South,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500341,2023-08-14,CUST1270,Call Center,North,Delivery Delay,1,Negative,Product quality was below expectations.,Yes
+500642,2023-08-15,CUST1206,Social Media,Central,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+501398,2023-08-15,CUST1206,Email,East,Delivery Delay,1,Negative,Refund process took too long.,Yes
+500343,2023-08-16,CUST1222,Email,North,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+501156,2023-08-17,CUST1477,Email,West,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+501360,2023-08-17,CUST1008,Social Media,East,Return/Refund,4,Positive,Fast delivery and good packaging.,Yes
+500732,2023-08-17,CUST1404,Call Center,South,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+501321,2023-08-17,CUST1449,Social Media,North,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+500334,2023-08-18,CUST1347,Website Survey,East,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501235,2023-08-18,CUST1195,Call Center,West,Product Quality,1,Negative,Poor customer service response.,Yes
+500045,2023-08-19,CUST1291,Social Media,South,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500946,2023-08-19,CUST1444,Call Center,East,Packaging,3,Neutral,Product met basic expectations.,Yes
+501364,2023-08-19,CUST1001,Website Survey,South,Packaging,5,Positive,Smooth app experience overall.,Yes
+500872,2023-08-20,CUST1248,Email,West,Customer Service,3,Neutral,Average experience overall.,Yes
+501158,2023-08-20,CUST1364,App Review,South,Product Quality,2,Negative,Overpriced compared to competitors.,No
+500129,2023-08-20,CUST1018,Call Center,East,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+501179,2023-08-21,CUST1405,Website Survey,West,Customer Service,3,Neutral,Average experience overall.,Yes
+501116,2023-08-22,CUST1235,Email,North,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500830,2023-08-22,CUST1243,Social Media,West,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500806,2023-08-23,CUST1246,App Review,Central,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+501245,2023-08-23,CUST1396,Website Survey,East,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500794,2023-08-23,CUST1405,Call Center,West,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500122,2023-08-23,CUST1265,Email,South,App/Website Issue,4,Positive,"Loved the product, will buy again.",Yes
+501293,2023-08-23,CUST1458,Email,East,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500822,2023-08-24,CUST1273,Call Center,East,Customer Service,1,Negative,App keeps crashing during checkout.,No
+500420,2023-08-24,CUST1281,App Review,North,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500419,2023-08-24,CUST1195,Social Media,Central,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501427,2023-08-24,CUST1479,Call Center,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500796,2023-08-24,CUST1457,Social Media,South,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+500183,2023-08-24,CUST1456,Call Center,Central,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500908,2023-08-25,CUST1265,Website Survey,West,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500018,2023-08-25,CUST1389,Social Media,North,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500068,2023-08-25,CUST1295,App Review,East,Pricing,3,Neutral,"Product was okay, nothing special.",Yes
+500685,2023-08-25,CUST1350,Website Survey,West,Pricing,3,Neutral,Average experience overall.,Yes
+500982,2023-08-26,CUST1455,Call Center,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500593,2023-08-26,CUST1096,Social Media,North,Packaging,5,Positive,Excellent customer service experience.,Yes
+500293,2023-08-26,CUST1367,Call Center,North,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+501097,2023-08-27,CUST1262,Website Survey,South,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+501226,2023-08-27,CUST1459,Email,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500032,2023-08-28,CUST1428,Website Survey,South,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500696,2023-08-28,CUST1041,Call Center,East,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500536,2023-08-28,CUST1093,App Review,Central,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501481,2023-08-28,CUST1401,Social Media,West,Pricing,1,Negative,Delivery was delayed by a week.,Yes
+500922,2023-08-29,CUST1304,Website Survey,Central,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500873,2023-08-30,CUST1255,App Review,North,App/Website Issue,4,Positive,Fast delivery and good packaging.,Yes
+500421,2023-08-30,CUST1390,Call Center,Central,Product Quality,2,Negative,Overpriced compared to competitors.,Yes
+500620,2023-08-30,CUST1011,Email,East,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500973,2023-08-30,CUST1118,Social Media,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501390,2023-08-31,CUST1103,Email,East,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500398,2023-08-31,CUST1101,App Review,East,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500371,2023-08-31,CUST1373,Email,East,Delivery Delay,1,Negative,App keeps crashing during checkout.,No
+501399,2023-08-31,CUST1050,Email,West,Customer Service,2,Negative,Product quality was below expectations.,No
+500903,2023-09-01,CUST1157,Call Center,West,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+500047,2023-09-02,CUST1144,Email,South,Customer Service,2,Negative,Product quality was below expectations.,No
+500664,2023-09-02,CUST1377,Call Center,West,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500692,2023-09-02,CUST1411,App Review,West,Packaging,3,Neutral,Average experience overall.,Yes
+500379,2023-09-02,CUST1099,Website Survey,East,Customer Service,2,Negative,Product quality was below expectations.,No
+500846,2023-09-02,CUST1013,Email,Central,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+501007,2023-09-03,CUST1001,Social Media,North,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500803,2023-09-04,CUST1089,Email,North,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500959,2023-09-04,CUST1116,Email,Central,Customer Service,3,Neutral,Average experience overall.,Yes
+501436,2023-09-04,CUST1185,Email,North,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+501198,2023-09-04,CUST1231,Call Center,Central,Customer Service,4,Positive,Smooth app experience overall.,Yes
+500217,2023-09-05,CUST1071,Social Media,West,Pricing,5,Positive,Smooth app experience overall.,Yes
+500161,2023-09-05,CUST1115,Email,North,Customer Service,3,Neutral,Average experience overall.,Yes
+500935,2023-09-05,CUST1168,App Review,North,Customer Service,3,Neutral,Average experience overall.,Yes
+501077,2023-09-06,CUST1161,Website Survey,West,Product Quality,2,Negative,Refund process took too long.,Yes
+500771,2023-09-06,CUST1215,App Review,South,Return/Refund,1,Negative,Product quality was below expectations.,Yes
+500663,2023-09-06,CUST1315,App Review,East,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500654,2023-09-06,CUST1030,Social Media,Central,App/Website Issue,2,Negative,Poor customer service response.,Yes
+500852,2023-09-07,CUST1034,Website Survey,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+501282,2023-09-07,CUST1077,App Review,Central,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+501164,2023-09-07,CUST1139,Social Media,West,Delivery Delay,4,Positive,Fast delivery and good packaging.,Yes
+500451,2023-09-07,CUST1021,Website Survey,South,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+501355,2023-09-08,CUST1211,Email,West,Packaging,2,Negative,Poor customer service response.,Yes
+501063,2023-09-08,CUST1497,Call Center,South,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500990,2023-09-09,CUST1100,Website Survey,South,Pricing,5,Positive,Smooth app experience overall.,Yes
+500981,2023-09-09,CUST1255,Call Center,Central,Customer Service,3,Neutral,Average experience overall.,Yes
+500879,2023-09-10,CUST1457,Website Survey,South,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500575,2023-09-10,CUST1454,App Review,East,Return/Refund,2,Negative,Refund process took too long.,Yes
+501337,2023-09-11,CUST1048,Social Media,West,Customer Service,3,Neutral,Average experience overall.,Yes
+501064,2023-09-11,CUST1415,Call Center,Central,Customer Service,2,Negative,Poor customer service response.,No
+500485,2023-09-12,CUST1488,Call Center,West,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501286,2023-09-12,CUST1184,Website Survey,West,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500320,2023-09-12,CUST1386,Call Center,Central,Customer Service,1,Negative,Refund process took too long.,Yes
+501085,2023-09-13,CUST1355,Email,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+501079,2023-09-14,CUST1312,Website Survey,West,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+501429,2023-09-14,CUST1431,Website Survey,Central,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+501138,2023-09-14,CUST1046,Website Survey,West,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+501295,2023-09-15,CUST1472,Email,East,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500342,2023-09-15,CUST1390,Social Media,South,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+501046,2023-09-16,CUST1116,App Review,West,Pricing,2,Negative,Refund process took too long.,Yes
+500010,2023-09-16,CUST1399,Social Media,Central,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+501178,2023-09-17,CUST1314,App Review,North,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+501308,2023-09-17,CUST1046,Social Media,South,Packaging,1,Negative,Poor customer service response.,No
+500253,2023-09-17,CUST1333,Call Center,North,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+500554,2023-09-18,CUST1423,Website Survey,North,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500405,2023-09-18,CUST1030,Email,East,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500179,2023-09-18,CUST1235,App Review,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+501499,2023-09-18,CUST1191,Call Center,North,Packaging,5,Positive,Smooth app experience overall.,Yes
+500622,2023-09-18,CUST1324,Website Survey,South,Product Quality,2,Negative,Delivery was delayed by a week.,No
+500848,2023-09-18,CUST1248,Website Survey,South,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500743,2023-09-18,CUST1156,Social Media,North,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+500505,2023-09-18,CUST1219,Website Survey,North,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+501431,2023-09-18,CUST1107,Social Media,West,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500638,2023-09-19,CUST1168,Email,Central,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500681,2023-09-19,CUST1173,Social Media,West,Product Quality,2,Negative,App keeps crashing during checkout.,No
+500494,2023-09-19,CUST1319,Email,West,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+501397,2023-09-20,CUST1204,Email,Central,Customer Service,2,Negative,Refund process took too long.,Yes
+501417,2023-09-21,CUST1007,Social Media,West,Pricing,2,Negative,Product quality was below expectations.,Yes
+500525,2023-09-22,CUST1497,Website Survey,Central,Pricing,2,Negative,Delivery was delayed by a week.,No
+500472,2023-09-24,CUST1304,Email,East,Pricing,1,Negative,Product quality was below expectations.,Yes
+500929,2023-09-24,CUST1348,Website Survey,Central,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500989,2023-09-24,CUST1383,App Review,South,Packaging,4,Positive,Excellent customer service experience.,Yes
+500928,2023-09-25,CUST1488,Call Center,Central,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+501073,2023-09-26,CUST1284,Call Center,East,Delivery Delay,2,Negative,Poor customer service response.,Yes
+501258,2023-09-26,CUST1411,Website Survey,East,Delivery Delay,1,Negative,Product quality was below expectations.,Yes
+500627,2023-09-26,CUST1141,Social Media,North,Pricing,1,Negative,Delivery was delayed by a week.,Yes
+500968,2023-09-26,CUST1118,Email,West,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500901,2023-09-27,CUST1461,Website Survey,Central,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500556,2023-09-27,CUST1270,Social Media,West,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500838,2023-09-27,CUST1094,Website Survey,South,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501325,2023-09-28,CUST1409,Call Center,East,Customer Service,2,Negative,Poor customer service response.,No
+501265,2023-09-29,CUST1054,Email,South,Return/Refund,4,Positive,"Loved the product, will buy again.",Yes
+500059,2023-09-29,CUST1480,Social Media,East,Customer Service,4,Positive,Smooth app experience overall.,Yes
+500481,2023-09-30,CUST1082,App Review,South,Pricing,2,Negative,Poor customer service response.,No
+500031,2023-09-30,CUST1396,Social Media,East,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500906,2023-09-30,CUST1171,Website Survey,East,App/Website Issue,4,Positive,"Loved the product, will buy again.",Yes
+501342,2023-09-30,CUST1042,Website Survey,North,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500637,2023-10-01,CUST1271,Call Center,West,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501209,2023-10-01,CUST1130,Website Survey,South,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500195,2023-10-02,CUST1224,App Review,North,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500777,2023-10-02,CUST1427,Call Center,Central,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+500518,2023-10-03,CUST1024,App Review,North,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500076,2023-10-03,CUST1177,Website Survey,North,Return/Refund,1,Negative,Poor customer service response.,Yes
+500121,2023-10-03,CUST1059,Email,South,Product Quality,2,Negative,Poor customer service response.,Yes
+500679,2023-10-03,CUST1030,Website Survey,East,Delivery Delay,4,Positive,Smooth app experience overall.,Yes
+500677,2023-10-04,CUST1318,App Review,Central,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+500203,2023-10-04,CUST1273,Email,Central,Customer Service,2,Negative,Poor customer service response.,Yes
+500141,2023-10-05,CUST1170,Call Center,East,Return/Refund,2,Negative,Product quality was below expectations.,Yes
+500951,2023-10-05,CUST1084,Social Media,West,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500891,2023-10-06,CUST1481,Call Center,East,Pricing,2,Negative,Poor customer service response.,Yes
+500656,2023-10-06,CUST1218,Website Survey,South,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+501433,2023-10-07,CUST1425,Website Survey,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500542,2023-10-07,CUST1307,Email,South,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500171,2023-10-07,CUST1446,App Review,North,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500962,2023-10-08,CUST1397,Call Center,Central,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+500228,2023-10-09,CUST1287,App Review,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500564,2023-10-09,CUST1047,Call Center,West,Delivery Delay,2,Negative,Refund process took too long.,No
+500430,2023-10-09,CUST1306,Call Center,North,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500267,2023-10-09,CUST1192,App Review,West,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+501228,2023-10-09,CUST1318,Call Center,West,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500804,2023-10-10,CUST1188,Call Center,North,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+500101,2023-10-10,CUST1297,App Review,Central,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+501448,2023-10-10,CUST1417,Website Survey,South,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+501150,2023-10-10,CUST1335,App Review,East,Product Quality,1,Negative,Overpriced compared to competitors.,Yes
+500275,2023-10-11,CUST1043,App Review,South,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500155,2023-10-11,CUST1027,App Review,Central,Delivery Delay,3,Neutral,Average experience overall.,Yes
+501403,2023-10-11,CUST1377,Social Media,North,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500243,2023-10-11,CUST1364,Website Survey,Central,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500050,2023-10-12,CUST1376,Email,West,Pricing,1,Negative,Refund process took too long.,No
+501137,2023-10-13,CUST1132,Social Media,Central,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500174,2023-10-13,CUST1458,Website Survey,East,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500557,2023-10-13,CUST1112,Website Survey,South,Customer Service,1,Negative,App keeps crashing during checkout.,Yes
+500187,2023-10-13,CUST1264,Social Media,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500286,2023-10-14,CUST1261,Website Survey,North,Customer Service,4,Positive,Fast delivery and good packaging.,Yes
+501302,2023-10-14,CUST1269,Social Media,West,Product Quality,2,Negative,Overpriced compared to competitors.,Yes
+500043,2023-10-14,CUST1180,Social Media,North,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500747,2023-10-14,CUST1285,Website Survey,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500188,2023-10-15,CUST1109,Email,North,Delivery Delay,4,Positive,"Great product quality, very satisfied!",Yes
+500065,2023-10-15,CUST1070,Website Survey,North,Customer Service,2,Negative,App keeps crashing during checkout.,Yes
+500400,2023-10-15,CUST1308,Social Media,South,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+500859,2023-10-16,CUST1472,App Review,West,Packaging,5,Positive,Smooth app experience overall.,Yes
+500165,2023-10-17,CUST1187,Social Media,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500969,2023-10-17,CUST1371,Call Center,South,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+501334,2023-10-17,CUST1010,Website Survey,West,Customer Service,2,Negative,Refund process took too long.,No
+500605,2023-10-17,CUST1058,Website Survey,South,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500245,2023-10-17,CUST1141,App Review,Central,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501131,2023-10-19,CUST1376,Email,West,App/Website Issue,4,Positive,"Loved the product, will buy again.",Yes
+500868,2023-10-20,CUST1010,Call Center,East,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500306,2023-10-20,CUST1492,Email,South,App/Website Issue,2,Negative,Product quality was below expectations.,No
+500365,2023-10-20,CUST1097,Email,East,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500926,2023-10-20,CUST1000,Website Survey,Central,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500075,2023-10-21,CUST1340,App Review,Central,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500986,2023-10-21,CUST1472,Call Center,South,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500268,2023-10-22,CUST1292,App Review,North,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+501005,2023-10-22,CUST1398,Social Media,North,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+501183,2023-10-22,CUST1284,Social Media,West,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501274,2023-10-23,CUST1105,Call Center,Central,Delivery Delay,2,Negative,Overpriced compared to competitors.,No
+500880,2023-10-23,CUST1057,Website Survey,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500248,2023-10-24,CUST1428,Website Survey,South,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+501102,2023-10-24,CUST1483,Call Center,West,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+500957,2023-10-25,CUST1018,App Review,South,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500189,2023-10-25,CUST1461,Website Survey,North,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500629,2023-10-25,CUST1420,Call Center,South,App/Website Issue,2,Negative,Refund process took too long.,Yes
+500843,2023-10-25,CUST1322,Call Center,South,Product Quality,1,Negative,App keeps crashing during checkout.,No
+500738,2023-10-25,CUST1040,Website Survey,South,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500537,2023-10-26,CUST1245,Call Center,North,Return/Refund,2,Negative,Poor customer service response.,Yes
+500611,2023-10-26,CUST1307,App Review,East,Product Quality,2,Negative,Delivery was delayed by a week.,No
+500652,2023-10-27,CUST1304,Website Survey,Central,Delivery Delay,1,Negative,Refund process took too long.,No
+500104,2023-10-28,CUST1071,Email,North,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500266,2023-10-28,CUST1435,App Review,North,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500790,2023-10-28,CUST1395,Website Survey,Central,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501466,2023-10-29,CUST1088,Call Center,Central,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500265,2023-10-29,CUST1408,Social Media,West,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+500302,2023-10-30,CUST1317,Social Media,West,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+501266,2023-10-30,CUST1247,Call Center,Central,Pricing,3,Neutral,Average experience overall.,Yes
+500316,2023-10-31,CUST1271,Email,West,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+501148,2023-10-31,CUST1423,Social Media,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500131,2023-10-31,CUST1473,Email,East,Packaging,3,Neutral,"Service was fine, no complaints.",Yes
+500255,2023-11-01,CUST1215,Website Survey,West,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+501195,2023-11-01,CUST1291,App Review,Central,Return/Refund,2,Negative,Refund process took too long.,No
+501377,2023-11-01,CUST1446,Social Media,South,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500576,2023-11-02,CUST1355,App Review,West,Product Quality,1,Negative,Overpriced compared to competitors.,Yes
+500295,2023-11-02,CUST1343,Call Center,West,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+501401,2023-11-04,CUST1199,Call Center,South,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+501180,2023-11-04,CUST1440,Social Media,South,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500645,2023-11-05,CUST1114,App Review,East,Delivery Delay,2,Negative,Product quality was below expectations.,No
+500230,2023-11-05,CUST1085,App Review,North,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500586,2023-11-05,CUST1255,Email,Central,Product Quality,2,Negative,Product quality was below expectations.,No
+500090,2023-11-06,CUST1404,App Review,South,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500152,2023-11-07,CUST1059,Website Survey,East,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500085,2023-11-07,CUST1031,Website Survey,South,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500632,2023-11-07,CUST1263,Website Survey,North,Delivery Delay,1,Negative,Poor customer service response.,Yes
+500548,2023-11-08,CUST1395,Website Survey,Central,Delivery Delay,4,Positive,"Loved the product, will buy again.",Yes
+501009,2023-11-08,CUST1032,Email,West,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500039,2023-11-08,CUST1429,Social Media,Central,Delivery Delay,1,Negative,Refund process took too long.,Yes
+501363,2023-11-08,CUST1377,App Review,West,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+501381,2023-11-09,CUST1438,Email,North,Pricing,2,Negative,Product quality was below expectations.,No
+501213,2023-11-09,CUST1138,App Review,West,Return/Refund,2,Negative,Product quality was below expectations.,Yes
+500139,2023-11-09,CUST1174,Call Center,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500844,2023-11-09,CUST1232,Email,West,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500109,2023-11-09,CUST1238,Call Center,Central,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500196,2023-11-10,CUST1128,App Review,Central,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500114,2023-11-10,CUST1003,Social Media,West,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+500446,2023-11-11,CUST1241,Website Survey,Central,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+500816,2023-11-11,CUST1153,Website Survey,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+500634,2023-11-11,CUST1352,Social Media,East,Delivery Delay,4,Positive,Fast delivery and good packaging.,Yes
+501015,2023-11-12,CUST1376,Social Media,North,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500292,2023-11-12,CUST1353,App Review,West,Delivery Delay,1,Negative,Overpriced compared to competitors.,Yes
+500821,2023-11-12,CUST1378,App Review,East,Customer Service,3,Neutral,Average experience overall.,Yes
+500742,2023-11-12,CUST1053,Website Survey,North,Product Quality,1,Negative,Delivery was delayed by a week.,Yes
+500763,2023-11-12,CUST1477,Call Center,South,Product Quality,2,Negative,Delivery was delayed by a week.,Yes
+500488,2023-11-13,CUST1343,Website Survey,North,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+501405,2023-11-14,CUST1329,Call Center,North,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500185,2023-11-14,CUST1415,App Review,West,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+501095,2023-11-14,CUST1002,Email,North,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500301,2023-11-14,CUST1325,App Review,South,Product Quality,1,Negative,Refund process took too long.,Yes
+501012,2023-11-14,CUST1149,App Review,Central,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500759,2023-11-15,CUST1280,Call Center,South,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+501052,2023-11-16,CUST1165,Email,West,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+501454,2023-11-17,CUST1133,Social Media,Central,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500014,2023-11-17,CUST1418,Social Media,North,Delivery Delay,3,Neutral,Average experience overall.,Yes
+501062,2023-11-17,CUST1496,Website Survey,West,Packaging,1,Negative,App keeps crashing during checkout.,Yes
+500071,2023-11-17,CUST1411,Website Survey,Central,Delivery Delay,1,Negative,Refund process took too long.,Yes
+500805,2023-11-18,CUST1136,Social Media,East,Packaging,4,Positive,"Loved the product, will buy again.",Yes
+500327,2023-11-18,CUST1096,Email,Central,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500722,2023-11-18,CUST1087,Website Survey,East,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500659,2023-11-19,CUST1176,Call Center,Central,Return/Refund,1,Negative,App keeps crashing during checkout.,Yes
+500134,2023-11-19,CUST1130,Email,North,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500915,2023-11-20,CUST1153,Website Survey,North,Customer Service,3,Neutral,Average experience overall.,Yes
+500315,2023-11-20,CUST1049,Website Survey,East,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+501461,2023-11-20,CUST1343,App Review,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500913,2023-11-20,CUST1338,App Review,East,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500572,2023-11-20,CUST1401,Website Survey,East,Product Quality,1,Negative,Refund process took too long.,No
+501030,2023-11-20,CUST1060,App Review,West,Delivery Delay,1,Negative,Product quality was below expectations.,Yes
+501196,2023-11-21,CUST1144,Call Center,Central,Customer Service,4,Positive,Smooth app experience overall.,Yes
+500447,2023-11-21,CUST1150,Email,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500246,2023-11-21,CUST1337,Website Survey,West,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500046,2023-11-21,CUST1373,Website Survey,West,Packaging,2,Negative,Refund process took too long.,Yes
+501070,2023-11-21,CUST1054,Social Media,North,Delivery Delay,4,Positive,Smooth app experience overall.,Yes
+500894,2023-11-21,CUST1207,Social Media,South,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501039,2023-11-21,CUST1189,Social Media,East,Pricing,3,Neutral,Product met basic expectations.,Yes
+500510,2023-11-22,CUST1069,Website Survey,North,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+500520,2023-11-22,CUST1204,Social Media,South,Packaging,2,Negative,Product quality was below expectations.,No
+501169,2023-11-22,CUST1265,Website Survey,Central,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500135,2023-11-23,CUST1321,Website Survey,East,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500307,2023-11-23,CUST1451,Website Survey,East,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500438,2023-11-23,CUST1304,Email,East,Delivery Delay,2,Negative,Refund process took too long.,Yes
+500001,2023-11-23,CUST1398,Social Media,South,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501176,2023-11-24,CUST1460,App Review,Central,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+501467,2023-11-24,CUST1125,Website Survey,Central,Delivery Delay,1,Negative,Delivery was delayed by a week.,No
+501026,2023-11-24,CUST1402,App Review,North,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500750,2023-11-24,CUST1492,Call Center,Central,Packaging,4,Positive,Fast delivery and good packaging.,Yes
+500145,2023-11-24,CUST1436,Email,East,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+501223,2023-11-25,CUST1146,Website Survey,North,Customer Service,3,Neutral,Average experience overall.,Yes
+501208,2023-11-25,CUST1109,Website Survey,West,Delivery Delay,2,Negative,App keeps crashing during checkout.,No
+500354,2023-11-26,CUST1313,Email,North,App/Website Issue,1,Negative,Overpriced compared to competitors.,Yes
+500370,2023-11-26,CUST1017,Website Survey,West,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+500297,2023-11-27,CUST1299,Website Survey,South,Return/Refund,1,Negative,Delivery was delayed by a week.,Yes
+500310,2023-11-27,CUST1469,Website Survey,East,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501114,2023-11-27,CUST1053,Social Media,Central,Product Quality,1,Negative,Overpriced compared to competitors.,Yes
+500810,2023-11-28,CUST1246,Call Center,East,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500603,2023-11-28,CUST1129,Website Survey,Central,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+501042,2023-11-29,CUST1471,Call Center,East,Pricing,5,Positive,Excellent customer service experience.,Yes
+500390,2023-11-29,CUST1465,Call Center,East,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500524,2023-11-29,CUST1414,App Review,North,Delivery Delay,4,Positive,Smooth app experience overall.,Yes
+500874,2023-11-30,CUST1372,App Review,South,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500836,2023-11-30,CUST1460,Website Survey,East,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500016,2023-11-30,CUST1331,Social Media,South,App/Website Issue,2,Negative,Overpriced compared to competitors.,Yes
+500749,2023-11-30,CUST1269,Call Center,North,Customer Service,5,Positive,Excellent customer service experience.,Yes
+501318,2023-11-30,CUST1101,Call Center,South,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+501210,2023-12-01,CUST1317,Call Center,North,Product Quality,3,Neutral,Average experience overall.,Yes
+500889,2023-12-01,CUST1228,Email,East,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+500545,2023-12-02,CUST1177,Email,East,Packaging,2,Negative,Refund process took too long.,No
+500651,2023-12-02,CUST1050,App Review,North,Product Quality,4,Positive,Excellent customer service experience.,Yes
+501393,2023-12-03,CUST1059,Website Survey,South,App/Website Issue,4,Positive,Excellent customer service experience.,Yes
+500971,2023-12-03,CUST1357,Website Survey,Central,Customer Service,1,Negative,Poor customer service response.,Yes
+500999,2023-12-03,CUST1065,Email,East,Product Quality,3,Neutral,Average experience overall.,Yes
+501225,2023-12-03,CUST1008,App Review,North,Pricing,1,Negative,Product quality was below expectations.,Yes
+501267,2023-12-03,CUST1094,Call Center,West,Delivery Delay,3,Neutral,Average experience overall.,Yes
+501447,2023-12-04,CUST1148,Social Media,South,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500697,2023-12-04,CUST1234,App Review,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501353,2023-12-04,CUST1033,Social Media,Central,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501076,2023-12-04,CUST1064,App Review,East,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500775,2023-12-05,CUST1400,Email,East,App/Website Issue,2,Negative,Delivery was delayed by a week.,Yes
+500898,2023-12-05,CUST1097,Website Survey,West,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+501362,2023-12-05,CUST1028,Call Center,South,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500861,2023-12-06,CUST1297,Email,West,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500374,2023-12-06,CUST1046,App Review,Central,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500350,2023-12-06,CUST1061,Social Media,Central,Product Quality,1,Negative,Poor customer service response.,No
+500552,2023-12-06,CUST1474,App Review,South,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+501290,2023-12-07,CUST1246,App Review,South,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500208,2023-12-07,CUST1380,Call Center,South,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500156,2023-12-07,CUST1354,App Review,Central,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+501350,2023-12-08,CUST1424,Social Media,West,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+500404,2023-12-09,CUST1264,Website Survey,West,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500394,2023-12-09,CUST1289,Call Center,South,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+501490,2023-12-10,CUST1422,Website Survey,West,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501389,2023-12-10,CUST1189,Website Survey,East,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+501280,2023-12-10,CUST1397,App Review,East,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500767,2023-12-10,CUST1372,Website Survey,North,Return/Refund,2,Negative,Refund process took too long.,No
+500466,2023-12-10,CUST1326,Call Center,North,Product Quality,2,Negative,Product quality was below expectations.,Yes
+500609,2023-12-11,CUST1022,Website Survey,West,Customer Service,2,Negative,Product quality was below expectations.,No
+501324,2023-12-11,CUST1458,Social Media,Central,Product Quality,2,Negative,Poor customer service response.,Yes
+500854,2023-12-13,CUST1071,Email,North,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+500037,2023-12-13,CUST1347,Website Survey,South,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501211,2023-12-14,CUST1047,Website Survey,West,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500811,2023-12-14,CUST1356,Call Center,North,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+501309,2023-12-14,CUST1184,Call Center,West,Customer Service,1,Negative,Delivery was delayed by a week.,Yes
+500812,2023-12-14,CUST1008,Website Survey,East,Packaging,2,Negative,Product quality was below expectations.,No
+500383,2023-12-14,CUST1306,Social Media,West,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500613,2023-12-14,CUST1369,Social Media,East,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500194,2023-12-15,CUST1144,Call Center,East,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500226,2023-12-15,CUST1387,App Review,East,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500088,2023-12-16,CUST1295,Social Media,South,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500940,2023-12-16,CUST1297,App Review,North,Delivery Delay,2,Negative,App keeps crashing during checkout.,No
+500034,2023-12-16,CUST1456,Call Center,Central,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500916,2023-12-16,CUST1451,Social Media,North,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500259,2023-12-17,CUST1378,Website Survey,North,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500780,2023-12-17,CUST1046,Email,North,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500132,2023-12-17,CUST1159,Call Center,North,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500426,2023-12-18,CUST1138,Website Survey,West,Pricing,3,Neutral,Average experience overall.,Yes
+501203,2023-12-18,CUST1346,Email,East,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500869,2023-12-18,CUST1120,Social Media,Central,Product Quality,3,Neutral,Average experience overall.,Yes
+501435,2023-12-18,CUST1488,Social Media,West,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500714,2023-12-19,CUST1119,Call Center,Central,App/Website Issue,1,Negative,Delivery was delayed by a week.,Yes
+501006,2023-12-19,CUST1030,Email,South,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501122,2023-12-19,CUST1048,App Review,North,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500005,2023-12-19,CUST1339,Call Center,North,Customer Service,2,Negative,Poor customer service response.,Yes
+500176,2023-12-19,CUST1392,App Review,North,Pricing,1,Negative,Poor customer service response.,No
+500927,2023-12-20,CUST1328,Call Center,East,Delivery Delay,4,Positive,"Great product quality, very satisfied!",Yes
+500389,2023-12-20,CUST1196,Call Center,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501231,2023-12-20,CUST1460,App Review,South,Return/Refund,1,Negative,Refund process took too long.,Yes
+501081,2023-12-20,CUST1436,App Review,South,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500628,2023-12-21,CUST1224,Call Center,South,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501020,2023-12-22,CUST1094,Email,South,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501297,2023-12-22,CUST1479,Email,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500454,2023-12-22,CUST1244,Website Survey,North,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+501367,2023-12-22,CUST1470,Social Media,East,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500115,2023-12-23,CUST1486,Website Survey,North,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501462,2023-12-24,CUST1255,Social Media,South,Customer Service,3,Neutral,Average experience overall.,Yes
+500649,2023-12-24,CUST1208,Call Center,West,Customer Service,2,Negative,App keeps crashing during checkout.,Yes
+501080,2023-12-25,CUST1123,Social Media,Central,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501320,2023-12-25,CUST1383,Email,North,Packaging,2,Negative,Product quality was below expectations.,Yes
+500148,2023-12-25,CUST1364,Social Media,West,Product Quality,2,Negative,Product quality was below expectations.,No
+500317,2023-12-25,CUST1488,Website Survey,South,Product Quality,3,Neutral,Average experience overall.,Yes
+500972,2023-12-25,CUST1071,Website Survey,Central,Customer Service,2,Negative,App keeps crashing during checkout.,Yes
+500713,2023-12-26,CUST1248,Email,East,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500336,2023-12-26,CUST1053,Website Survey,East,Product Quality,1,Negative,Delivery was delayed by a week.,Yes
+500100,2023-12-26,CUST1410,Social Media,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501135,2023-12-26,CUST1145,Website Survey,South,Product Quality,1,Negative,Refund process took too long.,Yes
+500514,2023-12-27,CUST1099,Email,South,Pricing,2,Negative,App keeps crashing during checkout.,Yes
+501366,2023-12-27,CUST1148,Website Survey,Central,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500739,2023-12-27,CUST1071,App Review,West,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500276,2023-12-28,CUST1257,App Review,South,Product Quality,1,Negative,Refund process took too long.,Yes
+500024,2023-12-28,CUST1176,Website Survey,East,Pricing,2,Negative,Refund process took too long.,Yes
+501341,2023-12-28,CUST1108,Social Media,West,App/Website Issue,2,Negative,Poor customer service response.,Yes
+501246,2023-12-28,CUST1116,Website Survey,North,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500416,2023-12-29,CUST1270,Email,South,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500878,2023-12-30,CUST1290,Website Survey,North,Packaging,5,Positive,Excellent customer service experience.,Yes
+500427,2023-12-30,CUST1379,Call Center,West,Delivery Delay,2,Negative,Refund process took too long.,Yes
+500947,2023-12-30,CUST1436,Call Center,East,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+500540,2023-12-31,CUST1347,Email,South,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+501292,2024-01-01,CUST1435,Social Media,North,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501206,2024-01-01,CUST1008,Email,South,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500304,2024-01-01,CUST1086,Social Media,North,Product Quality,5,Positive,Smooth app experience overall.,Yes
+501438,2024-01-02,CUST1383,Social Media,North,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500012,2024-01-02,CUST1054,Social Media,North,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500094,2024-01-04,CUST1074,Email,South,Product Quality,1,Negative,Poor customer service response.,Yes
+501141,2024-01-04,CUST1448,App Review,North,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501057,2024-01-04,CUST1312,Social Media,South,Pricing,4,Positive,Smooth app experience overall.,Yes
+500670,2024-01-05,CUST1426,Call Center,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501500,2024-01-05,CUST1454,Social Media,South,Packaging,2,Negative,Overpriced compared to competitors.,No
+500735,2024-01-05,CUST1279,Website Survey,South,Delivery Delay,2,Negative,Product quality was below expectations.,No
+500278,2024-01-05,CUST1179,Email,West,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500285,2024-01-06,CUST1232,Email,North,Delivery Delay,2,Negative,Poor customer service response.,Yes
+501348,2024-01-06,CUST1120,Website Survey,North,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500008,2024-01-06,CUST1477,App Review,South,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+500119,2024-01-06,CUST1394,Call Center,West,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500601,2024-01-06,CUST1137,Email,East,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500186,2024-01-07,CUST1338,App Review,East,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500538,2024-01-07,CUST1322,Call Center,North,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+501250,2024-01-09,CUST1449,Email,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501161,2024-01-09,CUST1301,Website Survey,Central,Packaging,1,Negative,App keeps crashing during checkout.,Yes
+500802,2024-01-09,CUST1012,App Review,West,Return/Refund,4,Positive,"Great product quality, very satisfied!",Yes
+501121,2024-01-09,CUST1060,App Review,South,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500058,2024-01-10,CUST1364,Website Survey,East,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500921,2024-01-10,CUST1024,Website Survey,West,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+500621,2024-01-11,CUST1327,Call Center,Central,Pricing,4,Positive,"Great product quality, very satisfied!",Yes
+501175,2024-01-12,CUST1288,App Review,West,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500017,2024-01-12,CUST1076,App Review,Central,Customer Service,2,Negative,Refund process took too long.,Yes
+500415,2024-01-12,CUST1235,Social Media,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501289,2024-01-12,CUST1204,Email,East,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501031,2024-01-13,CUST1300,Website Survey,East,Product Quality,4,Positive,Excellent customer service experience.,Yes
+500515,2024-01-14,CUST1316,Social Media,Central,Product Quality,4,Positive,Smooth app experience overall.,Yes
+501251,2024-01-14,CUST1316,App Review,North,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500305,2024-01-14,CUST1405,Social Media,West,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+501494,2024-01-14,CUST1325,Call Center,South,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+501041,2024-01-15,CUST1266,Social Media,West,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500666,2024-01-15,CUST1398,Email,North,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501432,2024-01-16,CUST1467,Email,East,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500936,2024-01-16,CUST1432,Email,East,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500498,2024-01-16,CUST1160,Email,Central,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+501488,2024-01-17,CUST1032,Call Center,East,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500842,2024-01-17,CUST1332,Email,East,Return/Refund,1,Negative,Overpriced compared to competitors.,No
+500193,2024-01-17,CUST1338,Call Center,Central,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+501089,2024-01-17,CUST1443,Website Survey,West,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500097,2024-01-17,CUST1163,Website Survey,North,Packaging,3,Neutral,Average experience overall.,Yes
+500701,2024-01-17,CUST1350,App Review,Central,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500824,2024-01-17,CUST1039,Email,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500471,2024-01-18,CUST1307,Social Media,East,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500877,2024-01-18,CUST1263,Social Media,Central,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500813,2024-01-19,CUST1406,App Review,Central,Packaging,5,Positive,Smooth app experience overall.,Yes
+500457,2024-01-20,CUST1270,Social Media,North,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500362,2024-01-20,CUST1203,Email,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501283,2024-01-21,CUST1025,Email,East,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+500340,2024-01-21,CUST1423,Call Center,North,Packaging,5,Positive,Excellent customer service experience.,Yes
+500102,2024-01-22,CUST1342,App Review,Central,Pricing,5,Positive,Excellent customer service experience.,Yes
+500358,2024-01-22,CUST1134,Website Survey,South,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+501157,2024-01-22,CUST1438,Email,Central,Product Quality,2,Negative,Poor customer service response.,Yes
+500865,2024-01-23,CUST1144,Call Center,East,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501285,2024-01-24,CUST1055,Email,North,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500516,2024-01-24,CUST1045,Social Media,North,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500691,2024-01-25,CUST1393,Website Survey,South,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500680,2024-01-25,CUST1311,Website Survey,West,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501298,2024-01-25,CUST1086,Social Media,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+500067,2024-01-26,CUST1458,Social Media,North,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+500881,2024-01-26,CUST1018,Email,North,Packaging,3,Neutral,Product met basic expectations.,Yes
+501497,2024-01-27,CUST1307,App Review,South,Pricing,5,Positive,Smooth app experience overall.,Yes
+500985,2024-01-28,CUST1344,App Review,North,Packaging,2,Negative,Product quality was below expectations.,Yes
+500890,2024-01-28,CUST1355,Website Survey,East,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500831,2024-01-28,CUST1093,Website Survey,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500862,2024-01-29,CUST1104,Social Media,Central,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+501311,2024-01-29,CUST1348,Call Center,West,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+501227,2024-01-29,CUST1197,Website Survey,North,Return/Refund,3,Neutral,Average experience overall.,Yes
+500367,2024-01-30,CUST1223,Website Survey,North,Delivery Delay,4,Positive,"Loved the product, will buy again.",Yes
+501329,2024-01-31,CUST1025,App Review,East,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+501145,2024-01-31,CUST1015,Website Survey,North,Pricing,3,Neutral,Product met basic expectations.,Yes
+500361,2024-02-01,CUST1136,Email,East,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500227,2024-02-01,CUST1313,Website Survey,West,Customer Service,5,Positive,Smooth app experience overall.,Yes
+501187,2024-02-01,CUST1269,App Review,East,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500912,2024-02-01,CUST1260,Website Survey,Central,Product Quality,4,Positive,Smooth app experience overall.,Yes
+501361,2024-02-01,CUST1366,Call Center,East,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501018,2024-02-02,CUST1197,Website Survey,West,Return/Refund,3,Neutral,Average experience overall.,Yes
+501303,2024-02-02,CUST1068,Call Center,East,Pricing,4,Positive,Smooth app experience overall.,Yes
+500639,2024-02-02,CUST1330,Email,West,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500271,2024-02-02,CUST1032,Website Survey,South,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500469,2024-02-03,CUST1062,App Review,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500785,2024-02-05,CUST1120,App Review,North,Customer Service,2,Negative,Poor customer service response.,Yes
+501215,2024-02-05,CUST1355,App Review,Central,Pricing,3,Neutral,"Product was okay, nothing special.",Yes
+500412,2024-02-05,CUST1034,Email,Central,Pricing,4,Positive,Excellent customer service experience.,Yes
+500223,2024-02-05,CUST1286,Email,West,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500425,2024-02-05,CUST1060,Call Center,East,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500633,2024-02-06,CUST1286,Email,East,Pricing,1,Negative,Refund process took too long.,Yes
+501326,2024-02-07,CUST1276,Website Survey,South,App/Website Issue,4,Positive,Excellent customer service experience.,Yes
+501307,2024-02-08,CUST1016,App Review,Central,Customer Service,5,Positive,Excellent customer service experience.,Yes
+501386,2024-02-09,CUST1303,App Review,East,Return/Refund,2,Negative,Delivery was delayed by a week.,Yes
+501065,2024-02-09,CUST1269,Call Center,Central,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501010,2024-02-10,CUST1263,Email,West,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+501359,2024-02-10,CUST1352,App Review,West,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500483,2024-02-10,CUST1143,App Review,East,Return/Refund,3,Neutral,Average experience overall.,Yes
+500239,2024-02-10,CUST1032,Call Center,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500693,2024-02-11,CUST1016,App Review,North,Delivery Delay,2,Negative,Product quality was below expectations.,No
+500096,2024-02-11,CUST1332,Call Center,West,Pricing,4,Positive,Excellent customer service experience.,Yes
+500467,2024-02-11,CUST1478,Website Survey,West,Customer Service,2,Negative,Refund process took too long.,No
+500344,2024-02-12,CUST1227,Call Center,Central,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+501241,2024-02-12,CUST1108,App Review,South,Delivery Delay,1,Negative,Delivery was delayed by a week.,No
+500977,2024-02-13,CUST1195,Website Survey,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501276,2024-02-13,CUST1017,Email,East,App/Website Issue,2,Negative,Product quality was below expectations.,Yes
+500684,2024-02-14,CUST1350,Call Center,Central,App/Website Issue,2,Negative,Poor customer service response.,Yes
+501465,2024-02-14,CUST1226,Call Center,North,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+501036,2024-02-14,CUST1239,Website Survey,East,Customer Service,5,Positive,Excellent customer service experience.,Yes
+501008,2024-02-15,CUST1260,Website Survey,West,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500413,2024-02-15,CUST1063,App Review,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500588,2024-02-16,CUST1313,Website Survey,North,Packaging,4,Positive,Smooth app experience overall.,Yes
+501056,2024-02-16,CUST1496,Email,South,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500391,2024-02-16,CUST1099,Social Media,East,App/Website Issue,1,Negative,Refund process took too long.,Yes
+500953,2024-02-16,CUST1072,Website Survey,West,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501115,2024-02-16,CUST1437,Call Center,East,App/Website Issue,2,Negative,Poor customer service response.,Yes
+500232,2024-02-16,CUST1134,App Review,West,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500199,2024-02-17,CUST1188,Website Survey,South,Product Quality,4,Positive,Fast delivery and good packaging.,Yes
+500800,2024-02-17,CUST1044,App Review,East,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500435,2024-02-18,CUST1271,Social Media,North,Product Quality,2,Negative,Refund process took too long.,Yes
+501168,2024-02-18,CUST1230,Social Media,North,Packaging,2,Negative,App keeps crashing during checkout.,Yes
+500975,2024-02-18,CUST1311,App Review,East,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+501317,2024-02-18,CUST1233,Call Center,East,Product Quality,2,Negative,Product quality was below expectations.,Yes
+500349,2024-02-19,CUST1193,Email,East,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500825,2024-02-19,CUST1367,Email,North,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+501469,2024-02-19,CUST1276,Website Survey,South,Return/Refund,2,Negative,Poor customer service response.,No
+500213,2024-02-20,CUST1243,Call Center,East,App/Website Issue,4,Positive,Smooth app experience overall.,Yes
+500716,2024-02-20,CUST1231,Social Media,West,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500896,2024-02-20,CUST1084,Social Media,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500130,2024-02-21,CUST1305,Website Survey,East,Customer Service,2,Negative,Poor customer service response.,No
+501124,2024-02-22,CUST1213,App Review,North,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500260,2024-02-22,CUST1352,Email,East,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500247,2024-02-22,CUST1376,App Review,North,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+501264,2024-02-22,CUST1097,Website Survey,South,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+501071,2024-02-23,CUST1326,Social Media,North,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500489,2024-02-23,CUST1117,Website Survey,Central,Delivery Delay,1,Negative,Refund process took too long.,Yes
+501243,2024-02-23,CUST1421,App Review,North,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500432,2024-02-24,CUST1024,Email,South,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500708,2024-02-24,CUST1152,Website Survey,North,App/Website Issue,4,Positive,Fast delivery and good packaging.,Yes
+500911,2024-02-24,CUST1108,Call Center,North,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+501479,2024-02-25,CUST1286,Website Survey,North,Customer Service,2,Negative,Refund process took too long.,Yes
+500998,2024-02-25,CUST1273,Social Media,Central,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500519,2024-02-25,CUST1427,Email,North,Product Quality,3,Neutral,Average experience overall.,Yes
+501422,2024-02-25,CUST1098,Website Survey,North,App/Website Issue,1,Negative,Delivery was delayed by a week.,Yes
+501451,2024-02-25,CUST1031,Website Survey,Central,Pricing,5,Positive,Smooth app experience overall.,Yes
+501001,2024-02-25,CUST1179,Email,Central,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500392,2024-02-25,CUST1023,Email,West,Customer Service,1,Negative,Overpriced compared to competitors.,No
+500284,2024-02-25,CUST1434,Call Center,North,Packaging,1,Negative,Overpriced compared to competitors.,Yes
+500624,2024-02-25,CUST1209,App Review,Central,Product Quality,2,Negative,App keeps crashing during checkout.,No
+500376,2024-02-26,CUST1329,Email,West,Product Quality,2,Negative,App keeps crashing during checkout.,No
+501017,2024-02-27,CUST1451,Email,East,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500686,2024-02-27,CUST1164,App Review,East,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500079,2024-02-27,CUST1089,Social Media,West,Customer Service,1,Negative,Product quality was below expectations.,Yes
+500429,2024-02-27,CUST1206,App Review,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+501486,2024-02-28,CUST1311,Call Center,Central,App/Website Issue,2,Negative,Refund process took too long.,Yes
+501098,2024-02-28,CUST1370,Social Media,North,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+501270,2024-02-29,CUST1091,Social Media,South,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+501300,2024-02-29,CUST1317,Social Media,West,Pricing,1,Negative,App keeps crashing during checkout.,Yes
+501296,2024-03-02,CUST1348,Call Center,South,Customer Service,3,Neutral,Average experience overall.,Yes
+501166,2024-03-02,CUST1052,Website Survey,North,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+501268,2024-03-02,CUST1411,Call Center,North,Customer Service,1,Negative,App keeps crashing during checkout.,Yes
+501003,2024-03-03,CUST1376,Email,East,Pricing,3,Neutral,Delivery was on time but packaging average.,Yes
+500950,2024-03-03,CUST1401,App Review,North,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+501043,2024-03-04,CUST1196,Website Survey,West,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500581,2024-03-04,CUST1281,Call Center,South,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500535,2024-03-04,CUST1035,Social Media,Central,Product Quality,1,Negative,Poor customer service response.,No
+501299,2024-03-04,CUST1353,Email,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+501457,2024-03-05,CUST1306,Call Center,South,Pricing,5,Positive,Smooth app experience overall.,Yes
+500949,2024-03-05,CUST1362,Call Center,South,Delivery Delay,2,Negative,Delivery was delayed by a week.,Yes
+500612,2024-03-06,CUST1249,Social Media,South,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501032,2024-03-06,CUST1143,Call Center,Central,Packaging,5,Positive,Smooth app experience overall.,Yes
+501458,2024-03-07,CUST1232,Email,South,Pricing,4,Positive,"Great product quality, very satisfied!",Yes
+500127,2024-03-07,CUST1157,App Review,South,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500330,2024-03-07,CUST1491,Social Media,East,Return/Refund,4,Positive,"Loved the product, will buy again.",Yes
+501312,2024-03-08,CUST1162,Social Media,West,App/Website Issue,4,Positive,"Loved the product, will buy again.",Yes
+500355,2024-03-08,CUST1345,Call Center,South,Packaging,2,Negative,Refund process took too long.,No
+500752,2024-03-08,CUST1240,App Review,South,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500573,2024-03-09,CUST1363,Email,North,Pricing,2,Negative,Poor customer service response.,No
+500871,2024-03-09,CUST1475,Email,North,Packaging,1,Negative,Overpriced compared to competitors.,Yes
+501047,2024-03-09,CUST1138,Email,South,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500751,2024-03-09,CUST1385,Social Media,Central,Product Quality,5,Positive,Smooth app experience overall.,Yes
+501442,2024-03-09,CUST1355,Call Center,East,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500734,2024-03-10,CUST1313,Email,North,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500133,2024-03-10,CUST1022,App Review,North,Pricing,1,Negative,Overpriced compared to competitors.,No
+500678,2024-03-10,CUST1206,Website Survey,West,Pricing,5,Positive,Smooth app experience overall.,Yes
+500933,2024-03-10,CUST1466,Social Media,North,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500128,2024-03-10,CUST1460,Call Center,North,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500887,2024-03-11,CUST1018,Email,West,Return/Refund,1,Negative,Product quality was below expectations.,No
+500635,2024-03-11,CUST1490,App Review,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+501391,2024-03-11,CUST1006,Call Center,North,Packaging,5,Positive,Smooth app experience overall.,Yes
+500932,2024-03-11,CUST1042,App Review,East,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500674,2024-03-11,CUST1111,App Review,North,Delivery Delay,1,Negative,Delivery was delayed by a week.,Yes
+500707,2024-03-12,CUST1247,App Review,South,Pricing,5,Positive,Excellent customer service experience.,Yes
+501061,2024-03-12,CUST1193,Website Survey,Central,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500791,2024-03-12,CUST1419,Email,South,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+501159,2024-03-13,CUST1447,Website Survey,Central,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500061,2024-03-13,CUST1149,App Review,East,App/Website Issue,2,Negative,App keeps crashing during checkout.,Yes
+500460,2024-03-13,CUST1272,Social Media,Central,Return/Refund,1,Negative,Poor customer service response.,Yes
+500172,2024-03-13,CUST1335,Call Center,West,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500527,2024-03-13,CUST1038,App Review,South,Product Quality,2,Negative,Refund process took too long.,Yes
+500690,2024-03-13,CUST1031,Call Center,West,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500847,2024-03-14,CUST1483,Social Media,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500252,2024-03-14,CUST1202,Website Survey,North,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500175,2024-03-14,CUST1111,App Review,North,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500799,2024-03-14,CUST1277,Email,Central,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500123,2024-03-16,CUST1125,Website Survey,North,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501087,2024-03-16,CUST1158,App Review,West,Delivery Delay,2,Negative,Poor customer service response.,Yes
+500764,2024-03-16,CUST1491,Website Survey,South,Packaging,2,Negative,Delivery was delayed by a week.,Yes
+501040,2024-03-17,CUST1168,Website Survey,North,Pricing,5,Positive,Excellent customer service experience.,Yes
+500807,2024-03-17,CUST1069,Social Media,Central,Pricing,4,Positive,Smooth app experience overall.,Yes
+500042,2024-03-17,CUST1104,Call Center,Central,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500618,2024-03-17,CUST1011,Website Survey,Central,Packaging,4,Positive,"Loved the product, will buy again.",Yes
+500282,2024-03-18,CUST1476,Social Media,North,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500388,2024-03-18,CUST1186,Website Survey,South,Return/Refund,2,Negative,Poor customer service response.,No
+500849,2024-03-18,CUST1214,Email,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500987,2024-03-18,CUST1036,Call Center,Central,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500356,2024-03-18,CUST1464,Social Media,West,Pricing,5,Positive,Excellent customer service experience.,Yes
+500273,2024-03-20,CUST1472,App Review,West,Product Quality,2,Negative,Product quality was below expectations.,No
+500224,2024-03-21,CUST1384,App Review,East,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500689,2024-03-21,CUST1447,Website Survey,Central,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+500360,2024-03-21,CUST1496,Call Center,East,Pricing,3,Neutral,Average experience overall.,Yes
+500298,2024-03-22,CUST1222,Website Survey,South,Pricing,3,Neutral,Average experience overall.,Yes
+500033,2024-03-22,CUST1160,Call Center,Central,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+501316,2024-03-22,CUST1352,Website Survey,Central,App/Website Issue,4,Positive,Fast delivery and good packaging.,Yes
+501055,2024-03-23,CUST1412,Website Survey,North,Pricing,3,Neutral,Product met basic expectations.,Yes
+500770,2024-03-24,CUST1001,App Review,East,App/Website Issue,2,Negative,Poor customer service response.,Yes
+501440,2024-03-24,CUST1186,Social Media,Central,App/Website Issue,2,Negative,Product quality was below expectations.,Yes
+501271,2024-03-24,CUST1189,Social Media,Central,Pricing,3,Neutral,Average experience overall.,Yes
+500850,2024-03-24,CUST1259,Call Center,North,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500456,2024-03-25,CUST1457,Call Center,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500308,2024-03-27,CUST1234,Website Survey,Central,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+501483,2024-03-27,CUST1043,Call Center,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500212,2024-03-27,CUST1447,Email,East,App/Website Issue,2,Negative,Refund process took too long.,No
+500082,2024-03-28,CUST1352,App Review,East,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+500590,2024-03-28,CUST1179,Call Center,East,App/Website Issue,2,Negative,Poor customer service response.,Yes
+500352,2024-03-28,CUST1206,Call Center,West,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500409,2024-03-28,CUST1253,Email,North,Delivery Delay,1,Negative,Overpriced compared to competitors.,Yes
+500826,2024-03-29,CUST1433,App Review,Central,Delivery Delay,1,Negative,Product quality was below expectations.,No
+501181,2024-03-29,CUST1455,Social Media,East,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+500157,2024-03-29,CUST1472,Email,East,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500153,2024-03-29,CUST1055,Call Center,East,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500902,2024-03-30,CUST1129,Call Center,East,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500154,2024-03-30,CUST1133,App Review,West,Pricing,3,Neutral,Average experience overall.,Yes
+501048,2024-03-30,CUST1193,Email,Central,Packaging,5,Positive,Excellent customer service experience.,Yes
+500095,2024-03-31,CUST1456,Website Survey,South,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500616,2024-03-31,CUST1226,Website Survey,Central,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+501336,2024-03-31,CUST1079,Email,East,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+501358,2024-04-01,CUST1335,App Review,West,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500964,2024-04-01,CUST1115,App Review,Central,Return/Refund,4,Positive,"Great product quality, very satisfied!",Yes
+500860,2024-04-02,CUST1082,Call Center,North,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+501281,2024-04-02,CUST1371,Social Media,Central,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+501023,2024-04-02,CUST1315,Website Survey,North,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500274,2024-04-04,CUST1111,Call Center,Central,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+501288,2024-04-04,CUST1411,Call Center,Central,Return/Refund,4,Positive,Fast delivery and good packaging.,Yes
+500531,2024-04-04,CUST1067,Call Center,West,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500436,2024-04-04,CUST1145,Website Survey,West,Packaging,5,Positive,Excellent customer service experience.,Yes
+500277,2024-04-05,CUST1049,Email,East,Pricing,3,Neutral,Product met basic expectations.,Yes
+500757,2024-04-07,CUST1174,App Review,North,Packaging,3,Neutral,"Service was fine, no complaints.",Yes
+500905,2024-04-07,CUST1187,App Review,Central,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+500625,2024-04-07,CUST1316,Website Survey,South,Pricing,2,Negative,Refund process took too long.,No
+500178,2024-04-07,CUST1109,Website Survey,North,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500917,2024-04-09,CUST1102,Website Survey,East,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500503,2024-04-09,CUST1036,Email,Central,Pricing,4,Positive,"Great product quality, very satisfied!",Yes
+500210,2024-04-10,CUST1132,App Review,East,Customer Service,3,Neutral,Average experience overall.,Yes
+500222,2024-04-11,CUST1276,Social Media,West,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500988,2024-04-11,CUST1089,App Review,West,Return/Refund,4,Positive,Excellent customer service experience.,Yes
+500323,2024-04-12,CUST1226,Social Media,Central,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500528,2024-04-12,CUST1287,Social Media,South,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+501254,2024-04-12,CUST1013,App Review,North,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500653,2024-04-13,CUST1018,Email,Central,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+501428,2024-04-14,CUST1113,Email,West,Delivery Delay,2,Negative,Delivery was delayed by a week.,Yes
+500125,2024-04-14,CUST1039,Website Survey,North,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+501028,2024-04-15,CUST1197,Website Survey,South,Packaging,1,Negative,Poor customer service response.,Yes
+500424,2024-04-16,CUST1002,Social Media,East,Product Quality,2,Negative,Poor customer service response.,Yes
+501252,2024-04-17,CUST1476,Website Survey,East,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500229,2024-04-17,CUST1046,Email,West,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+500729,2024-04-18,CUST1186,App Review,South,App/Website Issue,1,Negative,Poor customer service response.,Yes
+500450,2024-04-18,CUST1184,Email,North,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500107,2024-04-18,CUST1480,Call Center,North,Product Quality,3,Neutral,Average experience overall.,Yes
+500899,2024-04-18,CUST1011,Email,West,Customer Service,1,Negative,Product quality was below expectations.,Yes
+500598,2024-04-19,CUST1164,App Review,West,Product Quality,1,Negative,Product quality was below expectations.,No
+500961,2024-04-19,CUST1288,Social Media,Central,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500864,2024-04-20,CUST1430,Social Media,East,Product Quality,3,Neutral,Product met basic expectations.,Yes
+501443,2024-04-20,CUST1260,Website Survey,North,Product Quality,3,Neutral,Average experience overall.,Yes
+501493,2024-04-21,CUST1310,Email,Central,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500004,2024-04-21,CUST1312,Website Survey,East,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+501058,2024-04-22,CUST1181,App Review,West,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501090,2024-04-22,CUST1311,Social Media,East,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+501371,2024-04-22,CUST1003,Website Survey,South,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+500326,2024-04-23,CUST1347,Call Center,Central,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500657,2024-04-23,CUST1315,Email,East,Customer Service,1,Negative,Product quality was below expectations.,Yes
+500694,2024-04-24,CUST1386,Call Center,Central,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500602,2024-04-24,CUST1075,Call Center,West,Packaging,5,Positive,Smooth app experience overall.,Yes
+501323,2024-04-24,CUST1329,Email,South,Delivery Delay,1,Negative,Delivery was delayed by a week.,Yes
+500551,2024-04-24,CUST1019,Call Center,South,Product Quality,1,Negative,Delivery was delayed by a week.,Yes
+500703,2024-04-26,CUST1122,Call Center,East,Return/Refund,4,Positive,"Loved the product, will buy again.",Yes
+500453,2024-04-27,CUST1368,App Review,East,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500173,2024-04-27,CUST1326,Call Center,South,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500333,2024-04-27,CUST1218,Email,West,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500060,2024-04-27,CUST1104,Social Media,West,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+501357,2024-04-28,CUST1451,Email,South,App/Website Issue,1,Negative,Overpriced compared to competitors.,Yes
+501051,2024-04-28,CUST1272,App Review,South,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500529,2024-04-28,CUST1242,Website Survey,Central,Product Quality,2,Negative,Product quality was below expectations.,No
+500937,2024-04-29,CUST1162,Email,Central,Customer Service,1,Negative,Delivery was delayed by a week.,Yes
+500373,2024-04-29,CUST1159,Email,North,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+500200,2024-04-29,CUST1499,Email,South,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501117,2024-04-29,CUST1114,Social Media,South,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+501294,2024-04-30,CUST1020,Call Center,East,Product Quality,1,Negative,Product quality was below expectations.,Yes
+501207,2024-04-30,CUST1258,Website Survey,East,Product Quality,3,Neutral,Average experience overall.,Yes
+500099,2024-04-30,CUST1057,Call Center,Central,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500459,2024-04-30,CUST1132,Email,North,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500136,2024-04-30,CUST1191,Social Media,Central,Customer Service,2,Negative,Overpriced compared to competitors.,No
+500279,2024-05-01,CUST1159,Website Survey,Central,Delivery Delay,2,Negative,Product quality was below expectations.,No
+500943,2024-05-01,CUST1348,Website Survey,North,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+500941,2024-05-01,CUST1221,Website Survey,East,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500644,2024-05-01,CUST1259,Call Center,Central,Product Quality,4,Positive,Excellent customer service experience.,Yes
+500126,2024-05-02,CUST1417,Social Media,Central,Product Quality,4,Positive,Smooth app experience overall.,Yes
+501343,2024-05-03,CUST1323,App Review,North,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500428,2024-05-03,CUST1486,Website Survey,Central,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500403,2024-05-03,CUST1225,Social Media,Central,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500402,2024-05-03,CUST1068,Call Center,Central,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500138,2024-05-03,CUST1305,Email,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500574,2024-05-04,CUST1255,Social Media,Central,Packaging,2,Negative,Refund process took too long.,No
+500089,2024-05-04,CUST1368,Email,West,Customer Service,1,Negative,Poor customer service response.,No
+500976,2024-05-05,CUST1214,App Review,Central,App/Website Issue,4,Positive,Excellent customer service experience.,Yes
+500434,2024-05-05,CUST1454,Social Media,East,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501356,2024-05-06,CUST1130,Email,East,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500321,2024-05-07,CUST1319,Call Center,East,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500057,2024-05-08,CUST1004,Social Media,South,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+500377,2024-05-09,CUST1476,Social Media,West,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501201,2024-05-10,CUST1085,App Review,West,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500206,2024-05-10,CUST1117,Email,North,Pricing,3,Neutral,Delivery was on time but packaging average.,Yes
+500443,2024-05-12,CUST1458,Email,Central,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500177,2024-05-12,CUST1344,Call Center,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500795,2024-05-12,CUST1152,Website Survey,North,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501369,2024-05-12,CUST1060,Social Media,South,Customer Service,1,Negative,Poor customer service response.,Yes
+500250,2024-05-14,CUST1085,Call Center,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501421,2024-05-14,CUST1487,Website Survey,North,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501108,2024-05-15,CUST1243,Call Center,North,Pricing,5,Positive,Smooth app experience overall.,Yes
+501002,2024-05-16,CUST1162,App Review,East,Return/Refund,1,Negative,Product quality was below expectations.,Yes
+500470,2024-05-16,CUST1431,Call Center,East,Delivery Delay,2,Negative,Overpriced compared to competitors.,No
+500204,2024-05-17,CUST1130,Call Center,South,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500502,2024-05-18,CUST1019,Website Survey,West,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+501445,2024-05-18,CUST1024,Email,East,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+501489,2024-05-18,CUST1435,Call Center,North,Pricing,3,Neutral,Product met basic expectations.,Yes
+500147,2024-05-18,CUST1184,App Review,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501038,2024-05-19,CUST1074,Website Survey,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500242,2024-05-19,CUST1100,Social Media,Central,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500594,2024-05-20,CUST1125,Email,East,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+500566,2024-05-21,CUST1058,Email,South,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500280,2024-05-21,CUST1182,Website Survey,South,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500329,2024-05-22,CUST1217,Email,North,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+500441,2024-05-23,CUST1269,Website Survey,Central,Product Quality,2,Negative,Refund process took too long.,Yes
+501388,2024-05-24,CUST1158,Email,Central,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+501194,2024-05-24,CUST1330,Social Media,Central,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+500702,2024-05-25,CUST1080,Email,South,Customer Service,1,Negative,Refund process took too long.,Yes
+501437,2024-05-25,CUST1470,App Review,Central,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500168,2024-05-25,CUST1381,App Review,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500676,2024-05-25,CUST1271,Website Survey,Central,Delivery Delay,1,Negative,Overpriced compared to competitors.,No
+500623,2024-05-26,CUST1062,App Review,East,Customer Service,3,Neutral,Average experience overall.,Yes
+501306,2024-05-27,CUST1350,App Review,North,Pricing,3,Neutral,Delivery was on time but packaging average.,Yes
+501346,2024-05-27,CUST1378,App Review,Central,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+501128,2024-05-28,CUST1098,Email,Central,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500762,2024-05-29,CUST1270,App Review,South,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500888,2024-05-29,CUST1204,Social Media,East,Product Quality,2,Negative,Poor customer service response.,Yes
+500781,2024-05-29,CUST1306,Website Survey,West,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500414,2024-05-29,CUST1007,Social Media,Central,Pricing,2,Negative,App keeps crashing during checkout.,Yes
+500815,2024-05-29,CUST1389,Email,North,Packaging,1,Negative,App keeps crashing during checkout.,Yes
+501419,2024-05-30,CUST1036,Call Center,Central,Product Quality,1,Negative,Overpriced compared to competitors.,Yes
+500137,2024-05-30,CUST1151,Social Media,West,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+501332,2024-05-31,CUST1143,Website Survey,South,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500728,2024-05-31,CUST1115,Call Center,West,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500513,2024-05-31,CUST1040,Call Center,South,Customer Service,4,Positive,Excellent customer service experience.,Yes
+500857,2024-06-02,CUST1364,App Review,Central,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+501146,2024-06-02,CUST1310,Call Center,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500541,2024-06-02,CUST1420,Social Media,North,Customer Service,4,Positive,Excellent customer service experience.,Yes
+500798,2024-06-03,CUST1150,Email,West,Product Quality,2,Negative,Delivery was delayed by a week.,No
+501498,2024-06-03,CUST1336,App Review,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501411,2024-06-03,CUST1385,App Review,East,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500512,2024-06-04,CUST1049,App Review,North,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+501132,2024-06-05,CUST1034,Call Center,North,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+500401,2024-06-05,CUST1002,Email,Central,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500754,2024-06-05,CUST1482,Call Center,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500041,2024-06-05,CUST1267,App Review,North,Pricing,1,Negative,App keeps crashing during checkout.,Yes
+500495,2024-06-06,CUST1338,Social Media,West,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501232,2024-06-06,CUST1271,App Review,South,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500650,2024-06-06,CUST1362,Call Center,East,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501279,2024-06-06,CUST1204,Call Center,Central,Customer Service,2,Negative,Product quality was below expectations.,Yes
+500704,2024-06-06,CUST1358,Call Center,South,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500580,2024-06-07,CUST1176,Website Survey,North,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500782,2024-06-07,CUST1328,Social Media,North,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+501491,2024-06-07,CUST1034,Social Media,West,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500820,2024-06-08,CUST1483,Call Center,East,Customer Service,5,Positive,Smooth app experience overall.,Yes
+501242,2024-06-08,CUST1401,Social Media,West,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500914,2024-06-08,CUST1105,App Review,West,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500013,2024-06-08,CUST1489,Social Media,Central,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500720,2024-06-08,CUST1112,Social Media,Central,Customer Service,2,Negative,Refund process took too long.,Yes
+501404,2024-06-10,CUST1191,Website Survey,North,App/Website Issue,2,Negative,Overpriced compared to competitors.,Yes
+501072,2024-06-11,CUST1147,Social Media,North,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500942,2024-06-11,CUST1215,Email,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500718,2024-06-11,CUST1421,Social Media,East,Product Quality,1,Negative,Overpriced compared to competitors.,Yes
+500348,2024-06-11,CUST1312,Website Survey,East,Product Quality,1,Negative,Overpriced compared to competitors.,No
+500431,2024-06-12,CUST1419,Social Media,South,Pricing,4,Positive,Fast delivery and good packaging.,Yes
+500553,2024-06-12,CUST1466,Social Media,West,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+501237,2024-06-13,CUST1392,App Review,East,Packaging,1,Negative,Poor customer service response.,Yes
+500660,2024-06-14,CUST1356,Email,South,Packaging,3,Neutral,"Service was fine, no complaints.",Yes
+501247,2024-06-14,CUST1016,Call Center,North,Pricing,2,Negative,Delivery was delayed by a week.,No
+501140,2024-06-15,CUST1269,Social Media,Central,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500345,2024-06-15,CUST1193,Social Media,North,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+501224,2024-06-15,CUST1252,Call Center,East,Customer Service,2,Negative,Refund process took too long.,Yes
+500819,2024-06-15,CUST1233,Website Survey,South,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+501217,2024-06-16,CUST1118,Email,Central,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500993,2024-06-16,CUST1292,Email,West,Product Quality,1,Negative,Overpriced compared to competitors.,No
+501236,2024-06-16,CUST1466,Website Survey,West,Packaging,3,Neutral,Product met basic expectations.,Yes
+501022,2024-06-16,CUST1288,Website Survey,Central,Product Quality,1,Negative,Poor customer service response.,No
+500167,2024-06-16,CUST1290,Call Center,North,Packaging,3,Neutral,Product met basic expectations.,Yes
+500410,2024-06-16,CUST1075,Website Survey,West,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+501305,2024-06-17,CUST1098,Call Center,Central,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500051,2024-06-17,CUST1038,Call Center,South,Delivery Delay,2,Negative,Product quality was below expectations.,Yes
+500108,2024-06-17,CUST1379,Website Survey,Central,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+500272,2024-06-17,CUST1367,App Review,North,Packaging,4,Positive,Excellent customer service experience.,Yes
+500833,2024-06-18,CUST1472,App Review,West,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+501029,2024-06-18,CUST1343,Website Survey,North,Pricing,5,Positive,Excellent customer service experience.,Yes
+500160,2024-06-19,CUST1089,Email,West,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500169,2024-06-19,CUST1281,App Review,East,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+501144,2024-06-20,CUST1329,Social Media,South,Product Quality,3,Neutral,Product met basic expectations.,Yes
+501123,2024-06-21,CUST1193,Website Survey,West,Customer Service,3,Neutral,Average experience overall.,Yes
+500312,2024-06-21,CUST1389,Social Media,North,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+500396,2024-06-21,CUST1422,App Review,West,App/Website Issue,4,Positive,Fast delivery and good packaging.,Yes
+501049,2024-06-22,CUST1038,Call Center,East,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+501000,2024-06-23,CUST1095,Website Survey,South,Delivery Delay,2,Negative,Poor customer service response.,Yes
+501412,2024-06-24,CUST1291,Email,South,Product Quality,2,Negative,Poor customer service response.,Yes
+500944,2024-06-24,CUST1496,Social Media,North,Packaging,3,Neutral,Product met basic expectations.,Yes
+500856,2024-06-24,CUST1031,App Review,East,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500809,2024-06-25,CUST1427,Website Survey,South,Customer Service,1,Negative,Overpriced compared to competitors.,No
+501331,2024-06-25,CUST1053,Call Center,East,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500124,2024-06-25,CUST1047,Social Media,Central,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+500675,2024-06-25,CUST1419,App Review,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+500003,2024-06-26,CUST1191,Social Media,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500589,2024-06-26,CUST1366,Website Survey,East,Customer Service,4,Positive,Fast delivery and good packaging.,Yes
+501126,2024-06-26,CUST1402,App Review,North,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+501083,2024-06-27,CUST1131,Call Center,South,Pricing,5,Positive,Excellent customer service experience.,Yes
+500587,2024-06-27,CUST1486,App Review,South,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500779,2024-06-28,CUST1450,Email,West,Pricing,2,Negative,Poor customer service response.,Yes
+501191,2024-06-28,CUST1315,Call Center,North,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+501455,2024-06-28,CUST1441,Call Center,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500331,2024-06-28,CUST1240,App Review,Central,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501240,2024-06-28,CUST1262,App Review,West,App/Website Issue,1,Negative,Refund process took too long.,No
+501315,2024-06-29,CUST1464,App Review,Central,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500669,2024-06-29,CUST1302,Call Center,West,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+501182,2024-06-29,CUST1252,Email,North,Pricing,2,Negative,Refund process took too long.,Yes
+501037,2024-06-30,CUST1436,App Review,North,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500617,2024-06-30,CUST1063,App Review,North,Pricing,2,Negative,Product quality was below expectations.,Yes
+501314,2024-07-01,CUST1346,Email,West,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500020,2024-07-03,CUST1457,Email,South,Product Quality,2,Negative,Product quality was below expectations.,No
+500112,2024-07-04,CUST1140,App Review,North,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+501204,2024-07-04,CUST1209,Call Center,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+501025,2024-07-04,CUST1243,Email,West,Pricing,1,Negative,Poor customer service response.,No
+501024,2024-07-04,CUST1181,App Review,North,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500006,2024-07-05,CUST1233,Social Media,East,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500841,2024-07-05,CUST1112,Call Center,West,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+500758,2024-07-05,CUST1429,Email,East,Delivery Delay,1,Negative,Refund process took too long.,Yes
+501106,2024-07-05,CUST1087,App Review,East,Product Quality,2,Negative,Refund process took too long.,Yes
+501452,2024-07-06,CUST1268,Website Survey,East,Delivery Delay,1,Negative,Refund process took too long.,Yes
+500797,2024-07-06,CUST1108,Email,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500146,2024-07-08,CUST1001,Website Survey,South,Delivery Delay,1,Negative,Refund process took too long.,No
+501192,2024-07-08,CUST1486,App Review,West,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+501278,2024-07-08,CUST1196,Email,South,Return/Refund,1,Negative,Refund process took too long.,Yes
+501409,2024-07-08,CUST1391,Social Media,South,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501460,2024-07-08,CUST1258,Email,East,Delivery Delay,2,Negative,Product quality was below expectations.,Yes
+500300,2024-07-09,CUST1473,Social Media,South,Pricing,2,Negative,Refund process took too long.,No
+500808,2024-07-09,CUST1132,App Review,North,Packaging,2,Negative,Overpriced compared to competitors.,Yes
+500445,2024-07-10,CUST1190,Website Survey,North,Packaging,4,Positive,Smooth app experience overall.,Yes
+500035,2024-07-10,CUST1264,App Review,South,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500387,2024-07-10,CUST1158,Call Center,Central,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501287,2024-07-11,CUST1389,Email,West,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+500288,2024-07-12,CUST1475,Website Survey,East,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500384,2024-07-13,CUST1418,Call Center,North,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+501347,2024-07-13,CUST1195,Email,Central,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500867,2024-07-14,CUST1008,Call Center,South,Product Quality,2,Negative,Refund process took too long.,Yes
+500159,2024-07-14,CUST1053,Email,Central,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501091,2024-07-14,CUST1085,Website Survey,North,Customer Service,1,Negative,Product quality was below expectations.,Yes
+501402,2024-07-14,CUST1068,Social Media,North,Packaging,2,Negative,Overpriced compared to competitors.,Yes
+500318,2024-07-15,CUST1149,Call Center,Central,Packaging,4,Positive,"Loved the product, will buy again.",Yes
+500170,2024-07-15,CUST1272,Email,Central,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+501478,2024-07-15,CUST1195,Website Survey,South,Packaging,2,Negative,Poor customer service response.,Yes
+500029,2024-07-15,CUST1181,App Review,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501149,2024-07-17,CUST1028,Call Center,North,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+501257,2024-07-17,CUST1464,Email,Central,Product Quality,3,Neutral,Product met basic expectations.,Yes
+501339,2024-07-17,CUST1155,Call Center,Central,Delivery Delay,2,Negative,Overpriced compared to competitors.,No
+500895,2024-07-18,CUST1364,Call Center,East,Pricing,3,Neutral,Delivery was on time but packaging average.,Yes
+501394,2024-07-18,CUST1458,App Review,Central,Return/Refund,5,Positive,Smooth app experience overall.,Yes
+500385,2024-07-19,CUST1323,App Review,West,App/Website Issue,1,Negative,Refund process took too long.,Yes
+501105,2024-07-19,CUST1000,Social Media,North,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501262,2024-07-19,CUST1329,App Review,East,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501074,2024-07-20,CUST1032,Website Survey,North,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500486,2024-07-20,CUST1373,Website Survey,North,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500009,2024-07-20,CUST1349,Website Survey,Central,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+500596,2024-07-20,CUST1414,App Review,South,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501475,2024-07-21,CUST1463,Website Survey,West,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501484,2024-07-21,CUST1471,Call Center,East,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500028,2024-07-21,CUST1076,Social Media,West,Delivery Delay,1,Negative,Overpriced compared to competitors.,No
+501400,2024-07-21,CUST1149,Call Center,North,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500191,2024-07-22,CUST1143,Social Media,Central,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500233,2024-07-22,CUST1272,Social Media,East,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500073,2024-07-22,CUST1221,App Review,South,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+500994,2024-07-23,CUST1137,Social Media,South,Product Quality,1,Negative,Product quality was below expectations.,Yes
+501272,2024-07-23,CUST1337,Email,Central,App/Website Issue,2,Negative,App keeps crashing during checkout.,No
+501154,2024-07-24,CUST1183,Call Center,East,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+501147,2024-07-24,CUST1074,App Review,North,Packaging,3,Neutral,Product met basic expectations.,Yes
+501424,2024-07-25,CUST1291,App Review,South,App/Website Issue,2,Negative,Delivery was delayed by a week.,Yes
+501239,2024-07-25,CUST1321,Website Survey,West,Packaging,2,Negative,Poor customer service response.,Yes
+501045,2024-07-25,CUST1412,Website Survey,East,Return/Refund,1,Negative,Poor customer service response.,No
+501142,2024-07-25,CUST1083,Social Media,East,Pricing,3,Neutral,"Product was okay, nothing special.",Yes
+501177,2024-07-25,CUST1167,App Review,Central,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500569,2024-07-27,CUST1069,App Review,East,Pricing,4,Positive,Fast delivery and good packaging.,Yes
+500565,2024-07-29,CUST1353,Social Media,North,Packaging,1,Negative,Refund process took too long.,Yes
+501220,2024-07-29,CUST1490,App Review,South,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500181,2024-07-29,CUST1065,Social Media,North,App/Website Issue,2,Negative,Refund process took too long.,Yes
+500249,2024-07-30,CUST1473,Email,South,Packaging,2,Negative,Refund process took too long.,Yes
+501129,2024-07-30,CUST1449,Call Center,South,Product Quality,2,Negative,Delivery was delayed by a week.,No
+500567,2024-07-30,CUST1053,Website Survey,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501044,2024-07-31,CUST1062,Website Survey,West,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+501410,2024-07-31,CUST1267,Email,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500530,2024-08-01,CUST1240,Social Media,North,Return/Refund,4,Positive,"Great product quality, very satisfied!",Yes
+500550,2024-08-02,CUST1014,Email,Central,Product Quality,4,Positive,Fast delivery and good packaging.,Yes
+500464,2024-08-02,CUST1378,Website Survey,West,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500290,2024-08-03,CUST1226,Social Media,Central,Packaging,1,Negative,Delivery was delayed by a week.,Yes
+500606,2024-08-03,CUST1223,Email,South,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500997,2024-08-03,CUST1470,Email,Central,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500817,2024-08-04,CUST1082,Social Media,West,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500614,2024-08-05,CUST1357,Website Survey,West,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+501464,2024-08-06,CUST1467,Email,Central,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500490,2024-08-06,CUST1397,App Review,West,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+501273,2024-08-07,CUST1390,Website Survey,Central,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500792,2024-08-07,CUST1333,Social Media,North,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500359,2024-08-08,CUST1063,Email,North,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500744,2024-08-08,CUST1197,Social Media,South,Product Quality,2,Negative,App keeps crashing during checkout.,No
+500532,2024-08-08,CUST1480,Email,West,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500673,2024-08-08,CUST1037,Email,West,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500619,2024-08-09,CUST1448,Email,Central,Pricing,4,Positive,"Loved the product, will buy again.",Yes
+500983,2024-08-10,CUST1121,Social Media,North,Delivery Delay,2,Negative,Poor customer service response.,Yes
+501480,2024-08-10,CUST1007,Call Center,West,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500643,2024-08-12,CUST1083,Social Media,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501165,2024-08-13,CUST1498,Social Media,East,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500721,2024-08-13,CUST1249,Website Survey,East,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500523,2024-08-13,CUST1358,Social Media,West,Pricing,2,Negative,Product quality was below expectations.,No
+500662,2024-08-13,CUST1228,App Review,Central,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500539,2024-08-14,CUST1401,Call Center,South,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500700,2024-08-15,CUST1182,Website Survey,North,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+501256,2024-08-15,CUST1478,Call Center,North,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+501413,2024-08-15,CUST1488,Social Media,Central,Return/Refund,1,Negative,Product quality was below expectations.,No
+500672,2024-08-15,CUST1456,Email,East,Return/Refund,1,Negative,Overpriced compared to competitors.,Yes
+500056,2024-08-15,CUST1088,Website Survey,West,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500078,2024-08-15,CUST1466,Call Center,Central,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500533,2024-08-15,CUST1242,Website Survey,West,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500437,2024-08-16,CUST1460,Call Center,East,Delivery Delay,2,Negative,Poor customer service response.,No
+500036,2024-08-17,CUST1226,Social Media,South,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+500015,2024-08-17,CUST1105,App Review,Central,Customer Service,5,Positive,Excellent customer service experience.,Yes
+500955,2024-08-17,CUST1117,App Review,West,Delivery Delay,2,Negative,Poor customer service response.,Yes
+500325,2024-08-17,CUST1349,App Review,East,Pricing,5,Positive,Excellent customer service experience.,Yes
+500264,2024-08-17,CUST1323,Social Media,South,Customer Service,1,Negative,Refund process took too long.,Yes
+501450,2024-08-18,CUST1146,Email,South,Packaging,4,Positive,Fast delivery and good packaging.,Yes
+500996,2024-08-18,CUST1200,Call Center,West,Packaging,2,Negative,App keeps crashing during checkout.,No
+501162,2024-08-19,CUST1159,Social Media,West,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+501100,2024-08-19,CUST1445,App Review,South,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+501370,2024-08-19,CUST1123,Call Center,South,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500478,2024-08-19,CUST1361,Call Center,Central,Return/Refund,2,Negative,Delivery was delayed by a week.,Yes
+500834,2024-08-19,CUST1144,Call Center,Central,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+501414,2024-08-19,CUST1298,Email,Central,Return/Refund,2,Negative,Refund process took too long.,No
+501101,2024-08-20,CUST1457,Website Survey,West,Customer Service,2,Negative,Refund process took too long.,Yes
+500695,2024-08-22,CUST1197,Social Media,West,Packaging,3,Neutral,Average experience overall.,Yes
+500600,2024-08-22,CUST1336,Email,North,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500007,2024-08-22,CUST1067,Call Center,South,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+501112,2024-08-23,CUST1275,Website Survey,North,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+501354,2024-08-23,CUST1277,App Review,South,Product Quality,4,Positive,Fast delivery and good packaging.,Yes
+501134,2024-08-23,CUST1498,Call Center,East,Pricing,2,Negative,Product quality was below expectations.,Yes
+500952,2024-08-23,CUST1016,Call Center,East,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500547,2024-08-23,CUST1411,Call Center,East,Product Quality,2,Negative,App keeps crashing during checkout.,Yes
+500399,2024-08-24,CUST1313,Email,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501060,2024-08-24,CUST1386,Website Survey,North,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500661,2024-08-25,CUST1168,Email,North,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+501082,2024-08-25,CUST1190,Call Center,Central,Customer Service,1,Negative,Product quality was below expectations.,Yes
+500733,2024-08-27,CUST1052,Email,East,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501425,2024-08-27,CUST1169,Email,West,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+501420,2024-08-27,CUST1433,Website Survey,West,Customer Service,4,Positive,Excellent customer service experience.,Yes
+500103,2024-08-27,CUST1366,Email,Central,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500207,2024-08-28,CUST1008,App Review,East,Product Quality,4,Positive,Fast delivery and good packaging.,Yes
+501492,2024-08-28,CUST1010,Call Center,North,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500769,2024-08-28,CUST1367,App Review,West,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+501395,2024-08-28,CUST1353,Email,Central,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500571,2024-08-29,CUST1114,Call Center,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501155,2024-08-29,CUST1043,Call Center,West,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500086,2024-08-29,CUST1238,Website Survey,South,Product Quality,1,Negative,Overpriced compared to competitors.,No
+500592,2024-08-30,CUST1198,Call Center,East,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500741,2024-08-30,CUST1298,Email,Central,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500748,2024-08-30,CUST1013,Website Survey,South,Product Quality,2,Negative,Delivery was delayed by a week.,No
+500582,2024-08-31,CUST1399,Email,East,Customer Service,2,Negative,Refund process took too long.,Yes
+500918,2024-08-31,CUST1389,Call Center,North,Customer Service,5,Positive,Smooth app experience overall.,Yes
+500303,2024-08-31,CUST1029,Social Media,East,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500364,2024-09-01,CUST1123,Social Media,Central,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+501379,2024-09-01,CUST1038,App Review,North,Customer Service,2,Negative,Poor customer service response.,Yes
+500599,2024-09-01,CUST1073,App Review,West,Product Quality,3,Neutral,Product met basic expectations.,Yes
+500604,2024-09-01,CUST1235,Social Media,North,Delivery Delay,3,Neutral,Delivery was on time but packaging average.,Yes
+500665,2024-09-01,CUST1263,Website Survey,East,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500083,2024-09-02,CUST1307,Website Survey,South,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+501365,2024-09-03,CUST1067,Website Survey,South,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501284,2024-09-03,CUST1406,Social Media,North,Product Quality,1,Negative,Poor customer service response.,No
+500884,2024-09-03,CUST1263,Email,West,Product Quality,4,Positive,Fast delivery and good packaging.,Yes
+501238,2024-09-03,CUST1376,Email,East,Delivery Delay,1,Negative,Delivery was delayed by a week.,Yes
+501143,2024-09-04,CUST1009,Call Center,South,App/Website Issue,5,Positive,"Great product quality, very satisfied!",Yes
+500022,2024-09-04,CUST1008,Call Center,Central,Product Quality,3,Neutral,Average experience overall.,Yes
+500509,2024-09-04,CUST1261,Website Survey,South,Return/Refund,2,Negative,Refund process took too long.,Yes
+501333,2024-09-04,CUST1417,Website Survey,South,Delivery Delay,2,Negative,Overpriced compared to competitors.,No
+500863,2024-09-05,CUST1465,Website Survey,Central,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500892,2024-09-05,CUST1116,App Review,South,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500113,2024-09-05,CUST1345,Website Survey,West,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501189,2024-09-06,CUST1024,Email,West,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500281,2024-09-06,CUST1021,Call Center,West,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500474,2024-09-07,CUST1140,Website Survey,Central,Packaging,2,Negative,App keeps crashing during checkout.,Yes
+500052,2024-09-07,CUST1287,Email,East,Customer Service,2,Negative,Poor customer service response.,No
+500143,2024-09-07,CUST1165,Social Media,Central,Customer Service,3,Neutral,Average experience overall.,Yes
+500351,2024-09-08,CUST1467,Call Center,North,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501459,2024-09-08,CUST1254,Call Center,West,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501373,2024-09-08,CUST1052,Call Center,South,Return/Refund,2,Negative,Poor customer service response.,Yes
+500221,2024-09-08,CUST1114,App Review,East,App/Website Issue,3,Neutral,"Product was okay, nothing special.",Yes
+500760,2024-09-09,CUST1192,Website Survey,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500668,2024-09-09,CUST1385,Social Media,West,Product Quality,2,Negative,Delivery was delayed by a week.,Yes
+501407,2024-09-09,CUST1274,Social Media,North,Delivery Delay,4,Positive,"Great product quality, very satisfied!",Yes
+501374,2024-09-10,CUST1323,App Review,North,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500511,2024-09-10,CUST1152,Website Survey,West,Return/Refund,1,Negative,Product quality was below expectations.,Yes
+500875,2024-09-10,CUST1092,Social Media,South,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+500263,2024-09-10,CUST1441,Website Survey,South,Product Quality,4,Positive,Excellent customer service experience.,Yes
+501430,2024-09-11,CUST1464,Website Survey,Central,Packaging,2,Negative,Refund process took too long.,Yes
+500116,2024-09-11,CUST1195,Website Survey,South,Customer Service,3,Neutral,"Product was okay, nothing special.",Yes
+501130,2024-09-11,CUST1211,Call Center,Central,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500311,2024-09-11,CUST1183,Website Survey,West,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500294,2024-09-12,CUST1096,Email,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500117,2024-09-12,CUST1102,Call Center,North,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500853,2024-09-13,CUST1416,Social Media,Central,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501075,2024-09-13,CUST1134,Social Media,Central,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+500966,2024-09-14,CUST1391,Email,North,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501202,2024-09-15,CUST1179,Social Media,East,Pricing,2,Negative,Refund process took too long.,Yes
+501385,2024-09-15,CUST1156,Call Center,Central,Packaging,1,Negative,Overpriced compared to competitors.,Yes
+500144,2024-09-16,CUST1260,Social Media,Central,Product Quality,2,Negative,Poor customer service response.,No
+500182,2024-09-16,CUST1384,Email,East,App/Website Issue,1,Negative,Refund process took too long.,No
+500237,2024-09-18,CUST1480,Website Survey,East,Pricing,2,Negative,Poor customer service response.,Yes
+500923,2024-09-19,CUST1291,Call Center,North,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500084,2024-09-19,CUST1002,Website Survey,North,Return/Refund,4,Positive,Excellent customer service experience.,Yes
+500423,2024-09-19,CUST1379,App Review,North,Customer Service,1,Negative,App keeps crashing during checkout.,Yes
+501019,2024-09-19,CUST1044,Call Center,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500991,2024-09-19,CUST1022,App Review,South,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500070,2024-09-19,CUST1281,Website Survey,East,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500053,2024-09-19,CUST1379,Social Media,Central,Delivery Delay,2,Negative,Refund process took too long.,Yes
+501185,2024-09-20,CUST1294,Call Center,Central,Customer Service,2,Negative,Poor customer service response.,No
+500372,2024-09-20,CUST1359,Call Center,West,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500366,2024-09-21,CUST1330,Website Survey,East,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+501269,2024-09-22,CUST1475,Call Center,Central,Return/Refund,2,Negative,App keeps crashing during checkout.,Yes
+501275,2024-09-22,CUST1236,Email,East,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500458,2024-09-22,CUST1116,App Review,West,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501184,2024-09-23,CUST1098,Email,West,Pricing,1,Negative,Poor customer service response.,Yes
+500829,2024-09-23,CUST1077,Social Media,Central,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500956,2024-09-23,CUST1275,Call Center,North,Product Quality,2,Negative,Refund process took too long.,Yes
+500958,2024-09-23,CUST1238,Social Media,South,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500023,2024-09-24,CUST1143,Social Media,South,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500706,2024-09-25,CUST1119,Website Survey,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500482,2024-09-25,CUST1299,Social Media,West,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+501229,2024-09-26,CUST1383,App Review,South,Pricing,1,Negative,Refund process took too long.,Yes
+500546,2024-09-27,CUST1019,Social Media,East,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500508,2024-09-27,CUST1495,Social Media,East,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+500357,2024-09-27,CUST1077,Social Media,West,Pricing,3,Neutral,"Service was fine, no complaints.",Yes
+500198,2024-09-28,CUST1171,Email,North,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500939,2024-09-28,CUST1397,Email,South,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500786,2024-09-28,CUST1230,Call Center,South,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500909,2024-09-29,CUST1102,Social Media,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500561,2024-09-29,CUST1344,Website Survey,East,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+500468,2024-09-29,CUST1200,Social Media,Central,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500069,2024-09-30,CUST1199,Website Survey,East,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+501375,2024-09-30,CUST1379,App Review,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+500549,2024-10-01,CUST1306,Social Media,West,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501016,2024-10-01,CUST1026,App Review,South,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+500335,2024-10-01,CUST1051,Social Media,East,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+501127,2024-10-01,CUST1396,App Review,East,App/Website Issue,4,Positive,Smooth app experience overall.,Yes
+500479,2024-10-01,CUST1027,Email,South,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+501013,2024-10-01,CUST1087,Social Media,South,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500504,2024-10-02,CUST1369,Email,Central,Delivery Delay,5,Positive,"Great product quality, very satisfied!",Yes
+500322,2024-10-02,CUST1210,Email,North,Pricing,1,Negative,Delivery was delayed by a week.,No
+500270,2024-10-02,CUST1286,Email,Central,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+501470,2024-10-02,CUST1077,Email,West,Packaging,3,Neutral,"Service was fine, no complaints.",Yes
+500768,2024-10-04,CUST1489,App Review,North,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500995,2024-10-04,CUST1401,Website Survey,East,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500636,2024-10-05,CUST1460,Website Survey,East,Customer Service,4,Positive,Fast delivery and good packaging.,Yes
+500907,2024-10-05,CUST1006,App Review,East,Pricing,5,Positive,Excellent customer service experience.,Yes
+500954,2024-10-05,CUST1376,Social Media,East,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500241,2024-10-05,CUST1237,Website Survey,South,App/Website Issue,2,Negative,App keeps crashing during checkout.,Yes
+500375,2024-10-06,CUST1134,Call Center,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500369,2024-10-06,CUST1432,Call Center,Central,Product Quality,2,Negative,Poor customer service response.,Yes
+501167,2024-10-06,CUST1323,Website Survey,East,Pricing,2,Negative,Overpriced compared to competitors.,Yes
+501472,2024-10-06,CUST1056,Email,East,Product Quality,3,Neutral,Average experience overall.,Yes
+500395,2024-10-07,CUST1042,Email,North,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500106,2024-10-07,CUST1381,Social Media,North,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+501387,2024-10-07,CUST1153,Website Survey,North,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500299,2024-10-07,CUST1036,Call Center,West,Customer Service,1,Negative,Overpriced compared to competitors.,No
+501068,2024-10-07,CUST1213,Call Center,South,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+501392,2024-10-08,CUST1003,Website Survey,North,Pricing,3,Neutral,Delivery was on time but packaging average.,Yes
+501133,2024-10-09,CUST1406,Call Center,West,Pricing,3,Neutral,Average experience overall.,Yes
+500788,2024-10-10,CUST1072,Social Media,West,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500205,2024-10-10,CUST1092,App Review,North,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+501338,2024-10-10,CUST1237,Call Center,South,Product Quality,4,Positive,Smooth app experience overall.,Yes
+500062,2024-10-10,CUST1456,App Review,East,Return/Refund,2,Negative,Product quality was below expectations.,No
+500562,2024-10-11,CUST1188,Email,Central,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501485,2024-10-11,CUST1204,App Review,South,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+500641,2024-10-11,CUST1112,Call Center,East,Product Quality,2,Negative,Delivery was delayed by a week.,No
+500158,2024-10-11,CUST1319,App Review,Central,Product Quality,1,Negative,Poor customer service response.,Yes
+500406,2024-10-11,CUST1003,Social Media,Central,App/Website Issue,2,Negative,Overpriced compared to competitors.,No
+501086,2024-10-12,CUST1397,Social Media,North,Packaging,5,Positive,Excellent customer service experience.,Yes
+500712,2024-10-12,CUST1274,Social Media,Central,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501197,2024-10-14,CUST1152,Email,East,Product Quality,2,Negative,Delivery was delayed by a week.,Yes
+500851,2024-10-14,CUST1002,Email,North,App/Website Issue,4,Positive,Fast delivery and good packaging.,Yes
+500647,2024-10-14,CUST1395,App Review,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501234,2024-10-14,CUST1130,App Review,North,Customer Service,3,Neutral,"Service was fine, no complaints.",Yes
+500197,2024-10-14,CUST1205,App Review,West,Packaging,5,Positive,"Loved the product, will buy again.",Yes
+500655,2024-10-15,CUST1349,Website Survey,South,Return/Refund,1,Negative,Refund process took too long.,Yes
+500081,2024-10-15,CUST1324,App Review,North,Return/Refund,4,Positive,Excellent customer service experience.,Yes
+501233,2024-10-16,CUST1118,App Review,North,Packaging,3,Neutral,Average experience overall.,Yes
+500855,2024-10-16,CUST1395,Call Center,West,Delivery Delay,1,Negative,App keeps crashing during checkout.,No
+501301,2024-10-17,CUST1117,App Review,West,Product Quality,3,Neutral,"Product was okay, nothing special.",Yes
+501482,2024-10-18,CUST1052,Social Media,Central,Customer Service,3,Neutral,Average experience overall.,Yes
+500162,2024-10-18,CUST1319,Email,Central,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+501212,2024-10-18,CUST1236,App Review,South,Packaging,3,Neutral,Product met basic expectations.,Yes
+501352,2024-10-18,CUST1011,Website Survey,Central,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+501495,2024-10-19,CUST1330,Call Center,East,Customer Service,4,Positive,Excellent customer service experience.,Yes
+501261,2024-10-19,CUST1258,Call Center,Central,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500967,2024-10-19,CUST1324,Website Survey,West,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+501327,2024-10-20,CUST1061,Call Center,South,Pricing,2,Negative,Refund process took too long.,Yes
+501163,2024-10-20,CUST1034,Website Survey,South,Pricing,3,Neutral,Average experience overall.,Yes
+500870,2024-10-20,CUST1352,Social Media,North,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500201,2024-10-20,CUST1280,Social Media,North,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+501263,2024-10-21,CUST1407,Call Center,East,Customer Service,5,Positive,Fast delivery and good packaging.,Yes
+500832,2024-10-22,CUST1279,Call Center,South,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+500886,2024-10-22,CUST1118,Email,South,Product Quality,3,Neutral,Average experience overall.,Yes
+500477,2024-10-22,CUST1279,Website Survey,East,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500463,2024-10-23,CUST1399,Website Survey,South,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+500142,2024-10-23,CUST1482,Website Survey,North,Delivery Delay,3,Neutral,Average experience overall.,Yes
+501205,2024-10-24,CUST1093,App Review,North,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500473,2024-10-24,CUST1222,App Review,West,Customer Service,3,Neutral,Product met basic expectations.,Yes
+501034,2024-10-24,CUST1277,Website Survey,Central,Return/Refund,2,Negative,Overpriced compared to competitors.,No
+501188,2024-10-25,CUST1324,Email,Central,Pricing,5,Positive,Excellent customer service experience.,Yes
+500978,2024-10-25,CUST1471,Social Media,East,Product Quality,5,Positive,Excellent customer service experience.,Yes
+500667,2024-10-25,CUST1412,Email,Central,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500597,2024-10-26,CUST1004,App Review,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500683,2024-10-26,CUST1315,Website Survey,Central,Delivery Delay,3,Neutral,"Product was okay, nothing special.",Yes
+500839,2024-10-26,CUST1089,Website Survey,West,Packaging,4,Positive,"Loved the product, will buy again.",Yes
+500827,2024-10-26,CUST1366,App Review,South,App/Website Issue,4,Positive,"Great product quality, very satisfied!",Yes
+500965,2024-10-28,CUST1105,Email,West,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500583,2024-10-28,CUST1486,Social Media,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+501382,2024-10-28,CUST1314,Email,North,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+501033,2024-10-28,CUST1350,App Review,North,Product Quality,5,Positive,"Loved the product, will buy again.",Yes
+500444,2024-10-29,CUST1454,App Review,South,Delivery Delay,2,Negative,Refund process took too long.,Yes
+500544,2024-10-29,CUST1459,App Review,Central,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+500931,2024-10-29,CUST1215,Email,North,Packaging,1,Negative,Poor customer service response.,Yes
+500269,2024-10-29,CUST1148,Call Center,West,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+500411,2024-10-30,CUST1000,App Review,Central,Customer Service,1,Negative,App keeps crashing during checkout.,No
+501107,2024-10-30,CUST1242,Email,East,Delivery Delay,2,Negative,Overpriced compared to competitors.,Yes
+500025,2024-10-30,CUST1036,Website Survey,North,Delivery Delay,3,Neutral,Average experience overall.,Yes
+500257,2024-10-31,CUST1303,Website Survey,South,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+500480,2024-11-02,CUST1375,Social Media,South,Return/Refund,3,Neutral,Delivery was on time but packaging average.,Yes
+500948,2024-11-02,CUST1051,Website Survey,South,App/Website Issue,3,Neutral,Product met basic expectations.,Yes
+500449,2024-11-02,CUST1362,Social Media,West,Delivery Delay,5,Positive,"Loved the product, will buy again.",Yes
+501053,2024-11-04,CUST1005,Social Media,East,Product Quality,1,Negative,Delivery was delayed by a week.,Yes
+500166,2024-11-06,CUST1431,Website Survey,West,Product Quality,2,Negative,Delivery was delayed by a week.,Yes
+500793,2024-11-06,CUST1281,Call Center,West,Delivery Delay,1,Negative,Overpriced compared to competitors.,No
+500261,2024-11-06,CUST1333,Social Media,North,App/Website Issue,4,Positive,Smooth app experience overall.,Yes
+500439,2024-11-07,CUST1190,Call Center,Central,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500393,2024-11-07,CUST1473,Social Media,East,App/Website Issue,1,Negative,App keeps crashing during checkout.,Yes
+500711,2024-11-07,CUST1353,Website Survey,West,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500719,2024-11-08,CUST1088,Website Survey,South,Delivery Delay,4,Positive,"Loved the product, will buy again.",Yes
+501291,2024-11-08,CUST1066,Email,South,Delivery Delay,5,Positive,Fast delivery and good packaging.,Yes
+500291,2024-11-08,CUST1207,App Review,North,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+501050,2024-11-09,CUST1318,Social Media,North,Delivery Delay,2,Negative,Delivery was delayed by a week.,No
+501351,2024-11-09,CUST1485,Website Survey,South,Return/Refund,3,Neutral,"Product was okay, nothing special.",Yes
+500422,2024-11-09,CUST1240,Website Survey,West,Pricing,1,Negative,Poor customer service response.,Yes
+500517,2024-11-10,CUST1081,Social Media,North,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500309,2024-11-10,CUST1083,Email,East,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500783,2024-11-10,CUST1167,Email,Central,Packaging,4,Positive,"Great product quality, very satisfied!",Yes
+501249,2024-11-10,CUST1402,Call Center,Central,Product Quality,1,Negative,App keeps crashing during checkout.,Yes
+500980,2024-11-11,CUST1205,Email,East,Return/Refund,2,Negative,App keeps crashing during checkout.,Yes
+501319,2024-11-12,CUST1035,Social Media,South,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500709,2024-11-12,CUST1005,Website Survey,Central,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+500740,2024-11-12,CUST1213,Email,East,Pricing,1,Negative,Poor customer service response.,No
+500184,2024-11-13,CUST1348,App Review,South,Product Quality,2,Negative,App keeps crashing during checkout.,No
+500044,2024-11-14,CUST1320,Email,East,Pricing,1,Negative,Delivery was delayed by a week.,Yes
+501277,2024-11-14,CUST1372,Social Media,West,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500072,2024-11-14,CUST1361,Website Survey,East,Product Quality,1,Negative,Delivery was delayed by a week.,No
+500631,2024-11-14,CUST1098,App Review,North,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+500814,2024-11-14,CUST1314,Call Center,South,Product Quality,2,Negative,Poor customer service response.,No
+500140,2024-11-14,CUST1390,Social Media,West,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500866,2024-11-15,CUST1178,Social Media,South,Product Quality,5,Positive,Excellent customer service experience.,Yes
+501069,2024-11-16,CUST1466,Call Center,South,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500211,2024-11-16,CUST1252,Website Survey,South,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+501446,2024-11-16,CUST1481,Email,South,Return/Refund,1,Negative,Poor customer service response.,Yes
+500560,2024-11-16,CUST1272,Email,South,Pricing,5,Positive,Smooth app experience overall.,Yes
+500105,2024-11-16,CUST1132,Email,North,Packaging,5,Positive,"Great product quality, very satisfied!",Yes
+500765,2024-11-17,CUST1240,Social Media,South,Delivery Delay,4,Positive,Fast delivery and good packaging.,Yes
+500002,2024-11-17,CUST1383,Social Media,North,Customer Service,4,Positive,Excellent customer service experience.,Yes
+500110,2024-11-17,CUST1322,App Review,West,App/Website Issue,3,Neutral,Average experience overall.,Yes
+501330,2024-11-18,CUST1340,Email,East,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+501476,2024-11-18,CUST1049,Call Center,Central,Packaging,3,Neutral,Product met basic expectations.,Yes
+501067,2024-11-18,CUST1281,Email,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501378,2024-11-19,CUST1117,Call Center,South,Return/Refund,3,Neutral,"Service was fine, no complaints.",Yes
+500324,2024-11-19,CUST1337,Social Media,North,Customer Service,5,Positive,"Great product quality, very satisfied!",Yes
+501174,2024-11-19,CUST1496,Website Survey,West,App/Website Issue,2,Negative,Delivery was delayed by a week.,No
+501434,2024-11-20,CUST1219,App Review,West,Product Quality,3,Neutral,Average experience overall.,Yes
+501396,2024-11-20,CUST1357,Call Center,South,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500098,2024-11-20,CUST1003,Email,South,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500220,2024-11-21,CUST1414,Call Center,Central,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500876,2024-11-21,CUST1267,Email,Central,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500055,2024-11-21,CUST1076,App Review,East,Return/Refund,4,Positive,Fast delivery and good packaging.,Yes
+500296,2024-11-22,CUST1010,Website Survey,South,Return/Refund,2,Negative,Poor customer service response.,Yes
+501054,2024-11-23,CUST1277,Call Center,North,Packaging,3,Neutral,"Product was okay, nothing special.",Yes
+500930,2024-11-23,CUST1375,App Review,South,Pricing,4,Positive,Smooth app experience overall.,Yes
+500118,2024-11-23,CUST1085,Call Center,South,Pricing,3,Neutral,"Product was okay, nothing special.",Yes
+500452,2024-11-23,CUST1293,Website Survey,South,Pricing,5,Positive,Fast delivery and good packaging.,Yes
+500570,2024-11-24,CUST1340,Call Center,North,Packaging,5,Positive,Fast delivery and good packaging.,Yes
+501313,2024-11-24,CUST1197,Call Center,Central,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+501199,2024-11-24,CUST1084,Email,South,Return/Refund,3,Neutral,Product met basic expectations.,Yes
+501092,2024-11-25,CUST1120,Email,South,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500497,2024-11-25,CUST1127,Social Media,North,Packaging,1,Negative,Overpriced compared to competitors.,Yes
+500225,2024-11-25,CUST1028,Social Media,East,Customer Service,2,Negative,Refund process took too long.,Yes
+500080,2024-11-26,CUST1241,Call Center,West,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500730,2024-11-26,CUST1329,Call Center,North,App/Website Issue,4,Positive,Excellent customer service experience.,Yes
+501186,2024-11-26,CUST1095,Email,East,Return/Refund,2,Negative,Product quality was below expectations.,Yes
+501344,2024-11-27,CUST1425,Social Media,South,Product Quality,5,Positive,"Great product quality, very satisfied!",Yes
+500408,2024-11-27,CUST1116,Social Media,South,Return/Refund,5,Positive,Fast delivery and good packaging.,Yes
+500818,2024-11-28,CUST1448,Social Media,North,Return/Refund,5,Positive,Excellent customer service experience.,Yes
+500030,2024-11-28,CUST1149,Email,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501304,2024-11-29,CUST1274,Website Survey,North,App/Website Issue,5,Positive,Fast delivery and good packaging.,Yes
+500626,2024-11-29,CUST1094,Email,North,Return/Refund,1,Negative,Poor customer service response.,No
+501477,2024-12-01,CUST1420,Social Media,West,Product Quality,2,Negative,Overpriced compared to competitors.,No
+500202,2024-12-01,CUST1340,Website Survey,West,Product Quality,4,Positive,Excellent customer service experience.,Yes
+500753,2024-12-01,CUST1079,App Review,West,App/Website Issue,5,Positive,Excellent customer service experience.,Yes
+500736,2024-12-01,CUST1270,Call Center,West,Pricing,3,Neutral,Average experience overall.,Yes
+501468,2024-12-02,CUST1164,Email,North,Packaging,2,Negative,App keeps crashing during checkout.,No
+500725,2024-12-02,CUST1422,Call Center,North,App/Website Issue,5,Positive,Smooth app experience overall.,Yes
+501340,2024-12-03,CUST1410,Email,East,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500756,2024-12-03,CUST1481,Social Media,North,Product Quality,5,Positive,Smooth app experience overall.,Yes
+500784,2024-12-04,CUST1284,Website Survey,North,Packaging,2,Negative,Overpriced compared to competitors.,Yes
+500671,2024-12-06,CUST1187,Call Center,South,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+500433,2024-12-06,CUST1468,Social Media,North,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500054,2024-12-06,CUST1381,Website Survey,West,Delivery Delay,3,Neutral,"Service was fine, no complaints.",Yes
+500745,2024-12-07,CUST1494,Website Survey,North,Pricing,1,Negative,Delivery was delayed by a week.,Yes
+500038,2024-12-07,CUST1383,Social Media,South,Customer Service,2,Negative,Delivery was delayed by a week.,Yes
+501136,2024-12-08,CUST1426,Social Media,South,Customer Service,4,Positive,"Great product quality, very satisfied!",Yes
+500974,2024-12-08,CUST1226,App Review,West,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+500615,2024-12-09,CUST1368,Website Survey,Central,Pricing,5,Positive,Excellent customer service experience.,Yes
+500607,2024-12-09,CUST1361,Email,North,Customer Service,4,Positive,"Loved the product, will buy again.",Yes
+500568,2024-12-09,CUST1139,Call Center,East,Return/Refund,4,Positive,Excellent customer service experience.,Yes
+501259,2024-12-10,CUST1448,Call Center,South,Delivery Delay,1,Negative,Overpriced compared to competitors.,No
+500577,2024-12-10,CUST1468,Social Media,South,Return/Refund,1,Negative,Poor customer service response.,Yes
+500522,2024-12-10,CUST1181,App Review,South,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+501113,2024-12-10,CUST1486,Social Media,North,Pricing,4,Positive,Smooth app experience overall.,Yes
+500992,2024-12-10,CUST1363,Call Center,North,Product Quality,2,Negative,Overpriced compared to competitors.,Yes
+500027,2024-12-11,CUST1490,Call Center,South,Packaging,4,Positive,Fast delivery and good packaging.,Yes
+500724,2024-12-11,CUST1028,Email,North,Product Quality,1,Negative,Refund process took too long.,Yes
+501190,2024-12-13,CUST1101,App Review,South,App/Website Issue,5,Positive,"Loved the product, will buy again.",Yes
+501153,2024-12-14,CUST1356,Call Center,West,Product Quality,4,Positive,"Great product quality, very satisfied!",Yes
+501415,2024-12-14,CUST1126,Website Survey,East,Customer Service,3,Neutral,Product met basic expectations.,Yes
+500543,2024-12-14,CUST1349,Email,South,Customer Service,3,Neutral,Delivery was on time but packaging average.,Yes
+500521,2024-12-16,CUST1308,Social Media,Central,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+500190,2024-12-16,CUST1036,App Review,South,Product Quality,2,Negative,Product quality was below expectations.,No
+500715,2024-12-16,CUST1269,Email,West,Product Quality,1,Negative,Delivery was delayed by a week.,No
+500240,2024-12-16,CUST1277,Website Survey,East,Customer Service,1,Negative,App keeps crashing during checkout.,Yes
+501349,2024-12-17,CUST1437,Call Center,North,Delivery Delay,5,Positive,Excellent customer service experience.,Yes
+500484,2024-12-17,CUST1334,Website Survey,East,Product Quality,4,Positive,"Loved the product, will buy again.",Yes
+501111,2024-12-18,CUST1195,Email,North,Delivery Delay,2,Negative,Refund process took too long.,Yes
+500120,2024-12-18,CUST1096,Website Survey,West,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+501248,2024-12-18,CUST1226,Call Center,West,Customer Service,1,Negative,Overpriced compared to competitors.,Yes
+500945,2024-12-18,CUST1390,Email,West,Pricing,3,Neutral,"Product was okay, nothing special.",Yes
+500164,2024-12-19,CUST1009,Call Center,Central,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+500893,2024-12-19,CUST1031,Email,East,Pricing,5,Positive,"Great product quality, very satisfied!",Yes
+500595,2024-12-19,CUST1470,Call Center,West,Product Quality,4,Positive,Excellent customer service experience.,Yes
+500353,2024-12-20,CUST1013,Email,Central,Delivery Delay,3,Neutral,Product met basic expectations.,Yes
+501380,2024-12-20,CUST1480,Website Survey,South,Delivery Delay,4,Positive,Excellent customer service experience.,Yes
+501383,2024-12-21,CUST1339,App Review,South,Delivery Delay,1,Negative,App keeps crashing during checkout.,Yes
+500710,2024-12-21,CUST1255,Call Center,South,Return/Refund,2,Negative,App keeps crashing during checkout.,Yes
+501260,2024-12-22,CUST1218,Website Survey,South,Packaging,3,Neutral,Delivery was on time but packaging average.,Yes
+500475,2024-12-23,CUST1261,App Review,West,Delivery Delay,2,Negative,App keeps crashing during checkout.,Yes
+500500,2024-12-24,CUST1451,Website Survey,East,Pricing,5,Positive,"Loved the product, will buy again.",Yes
+501216,2024-12-24,CUST1336,Website Survey,West,Return/Refund,3,Neutral,Average experience overall.,Yes
+501244,2024-12-25,CUST1348,Email,North,Return/Refund,4,Positive,"Great product quality, very satisfied!",Yes
+500218,2024-12-26,CUST1251,Call Center,East,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500442,2024-12-26,CUST1025,Social Media,South,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500216,2024-12-26,CUST1497,Social Media,South,App/Website Issue,3,Neutral,"Service was fine, no complaints.",Yes
+500563,2024-12-26,CUST1252,Website Survey,Central,App/Website Issue,3,Neutral,Average experience overall.,Yes
+500766,2024-12-26,CUST1318,Call Center,West,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+501218,2024-12-26,CUST1086,Email,Central,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+501372,2024-12-27,CUST1273,Social Media,South,Customer Service,2,Negative,Overpriced compared to competitors.,Yes
+500163,2024-12-27,CUST1277,Website Survey,West,Return/Refund,5,Positive,"Loved the product, will buy again.",Yes
+500979,2024-12-27,CUST1117,App Review,West,Product Quality,3,Neutral,"Service was fine, no complaints.",Yes
+500688,2024-12-27,CUST1251,Call Center,West,Delivery Delay,2,Negative,Product quality was below expectations.,Yes
+501423,2024-12-28,CUST1025,Call Center,Central,Product Quality,2,Negative,Poor customer service response.,Yes
+501093,2024-12-28,CUST1236,App Review,Central,Return/Refund,5,Positive,"Great product quality, very satisfied!",Yes
+501221,2024-12-28,CUST1318,Email,East,Product Quality,3,Neutral,Delivery was on time but packaging average.,Yes
+501230,2024-12-29,CUST1051,App Review,Central,Product Quality,2,Negative,Refund process took too long.,Yes
+500256,2024-12-30,CUST1292,Social Media,North,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+501139,2024-12-30,CUST1336,Call Center,North,Return/Refund,2,Negative,Refund process took too long.,No
+500448,2024-12-30,CUST1136,Website Survey,East,Packaging,5,Positive,Smooth app experience overall.,Yes
+501120,2024-12-30,CUST1455,Email,South,Customer Service,2,Negative,Refund process took too long.,Yes
+501004,2024-12-30,CUST1432,Call Center,North,Packaging,3,Neutral,Product met basic expectations.,Yes
+501255,2024-12-30,CUST1269,Website Survey,South,App/Website Issue,3,Neutral,Delivery was on time but packaging average.,Yes
+500900,2024-12-30,CUST1402,Social Media,South,Delivery Delay,5,Positive,Smooth app experience overall.,Yes
+500787,2024-12-30,CUST1491,Social Media,West,Delivery Delay,4,Positive,Fast delivery and good packaging.,Yes
+500287,2024-12-31,CUST1060,Social Media,West,Customer Service,5,Positive,"Loved the product, will buy again.",Yes
+500755,2024-12-31,CUST1200,Email,North,Product Quality,5,Positive,Fast delivery and good packaging.,Yes
+500726,2024-12-31,CUST1120,App Review,South,Packaging,2,Negative,Overpriced compared to competitors.,Yes
